@@ -412,7 +412,7 @@ No target below has been approved, and **no value has been measured with custome
 |---|---|---|
 | D1 | Earlier documents in this directory called the architecture "proposed, not as-built". The application is largely built | Replaced by as-built descriptions with status |
 | D2 | Ecosystem pages call Report Studio "planned", while an in-app implementation exists | Both are true for different things. The in-app function is CAS-RPT-02, the product is planned |
-| D3 | The repository instructions and the startup submission call JANE "customer-facing", while the product brief and the MJETHRO-AI documents describe an agent for users inside CASMIQ | The brief is followed. The owner should decide the wording |
+| D3 | The repository instructions and the startup submission called JANE "customer-facing", while the product brief and the MJETHRO-AI documents describe an agent for users inside CASMIQ | Resolved on December 25, 2026. JANE is the agent for the sales CRM and is not customer-facing. The wording was corrected |
 | D4 | Ecosystem pages place JANE in "preview branches only". Its interface with scripted replies is now on the main line and off by default | Stated in CAS-AIA-01. The live connection is still on a branch |
 | D5 | CASMIQ is described as a "real estate sales CRM" in several places and as intelligent business operations in the new positioning | This set uses the new positioning and states the present market |
 | D6 | The CASMIQ name is complete only on the self-service line. An earlier working name remains in parts of the main line | Part of WP-01 |

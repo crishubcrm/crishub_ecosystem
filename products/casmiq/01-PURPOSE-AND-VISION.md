@@ -342,6 +342,8 @@ The documentation set answers seven questions about the product. The same questi
 | Question | Answer |
 |---|---|
 | Purpose and vision | Reach any authorized part of the application by conversation, without giving the assistant authority of its own |
+| Audience (decided December 25, 2026) | JANE is the agent for people who work in the sales CRM. It is not customer-facing |
+| Guiding principle | What matters most is that an agent has the skills appropriate for the user it serves. A customer-facing assistant would likely use different skills. Whether it would be JANE or a new agent is not decided |
 | Design and specifications | [CAS-AIA-01, CAS-AIA-02, CAS-AIA-04](02-DESIGN-AND-SPECIFICATIONS.md#39-ai-assistance) |
 | Architecture and technology | Interface, broker, delegated identity, capability catalog: [document 03, section 6](03-ARCHITECTURE-AND-TECHNOLOGY.md#6-ai-architecture) |
 | Process and flows | [Document 04, section 6](04-PROCESS-AND-DESIGN-FLOWS.md#6-ai-interaction-flows) |
@@ -412,7 +414,7 @@ The vision is direction, not commitment. The [roadmap](07-ROADMAP.md) classifies
 
 | # | Question | Why it matters |
 |---|---|---|
-| Q1 | Is JANE only an assistant for people who work inside CASMIQ, or also an assistant for buyers? Ecosystem guidance elsewhere in this repository calls JANE "customer-facing", while the current product brief describes the agent that users communicate with inside CASMIQ. This set follows the brief | Different identity, privacy and safety designs |
+| Q1 | If a customer-facing assistant is built, is it JANE with different skills or a new agent? JANE's present audience is [decided](#72-jane-integration): people who work in the sales CRM | Different identity, privacy and safety designs |
 | Q2 | Who owns intelligent matching: CASMIQ, MJETHRO-AI or a separate technology? | Decides contracts, licensing and data flow |
 | Q3 | What are the plans, prices and trial terms? | Required before commercial launch. No price is implied anywhere in this set |
 | Q4 | Which second industry would be the first test of reuse? | Turns a design property into evidence |

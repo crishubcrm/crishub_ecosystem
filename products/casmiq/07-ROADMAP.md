@@ -125,7 +125,7 @@ flowchart TB
 | Independent Workflow Studio | Processes across applications | Conceptual for CASMIQ |
 | Learned ranking and forecasting | Only with outcomes and a baseline | Research |
 | Proactive assistance | JANE points out changes within rules chosen by the user | Conceptual |
-| Assistant for buyers | Separate identity, privacy and safety design | Conceptual, see Q1 |
+| Assistant for buyers | Skills suited to customers, with separate identity, privacy and safety design. JANE or a new agent: not decided | Conceptual, see Q1 |
 | Multi-language interface | Beginning with the languages of the pilot | Proposed |
 
 ## 7. Technology evolution

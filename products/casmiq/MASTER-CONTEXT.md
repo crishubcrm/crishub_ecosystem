@@ -160,7 +160,7 @@ Short term: consolidate and prove. Medium term: assist and configure. Long term:
 
 ## 19. Open product questions
 
-The most important: JANE's audience (Q1), owner of matching (Q2), plans and prices (Q3), scope of the first release (Q20), pilot and baseline (Q25), response target and conversion definition (Q6, Q7), AI provider and data position (Q13). Each primary document lists its own questions. The numbers are unique in the set.
+The most important: agent for a possible customer-facing assistant (Q1), owner of matching (Q2), plans and prices (Q3), scope of the first release (Q20), pilot and baseline (Q25), response target and conversion definition (Q6, Q7), AI provider and data position (Q13). Each primary document lists its own questions. The numbers are unique in the set.
 
 ## 20. Primary documents
 
