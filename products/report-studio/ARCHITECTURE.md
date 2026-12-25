@@ -1,3 +1,5 @@
+> Historical baseline. For current proposed design see [03-ARCHITECTURE-AND-TECHNOLOGY.md](03-ARCHITECTURE-AND-TECHNOLOGY.md).
+
 # Report Studio — Logical architecture
 
 Status: proposed architecture, not an as-built specification.
