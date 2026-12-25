@@ -3,7 +3,7 @@
 Status: proposed architecture, not an as-built specification.
 
 ## Responsibilities
-Reusable intelligence engine; JANE is the CASMIQ-facing agent, not the engine itself.
+MJETHRO-AI is an independent, reusable intelligence platform, currently in development preview and not live in CASMIQ. JANE is a specialized real estate AI assistant in preview branches only; it is distinct from the engine. Any JANE or CASMIQ integration is proposed, not deployed.
 
 ## Components
 Agent gateway, orchestration, context retrieval, model adapter, tool registry, policy enforcement, execution coordinator, telemetry.

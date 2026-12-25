@@ -1,5 +1,14 @@
 # Product ecosystem
 
-CASMIQ is the flagship intelligent business operations platform, starting with real estate. MJETHRO-AI is the underlying reusable AI technology; JANE is the user-facing agent within CASMIQ. Workflow Studio and Report Studio are technology development initiatives with potential reuse beyond real estate. COMIQ is a separate product folder reserved for its future definition. Product status and technical claims must be verified before publication.
+CASMIQ is the flagship real estate sales CRM SaaS: a functional prototype / MVP in staging at [staging.casmiq.uk](https://staging.casmiq.uk), and pre-revenue. MJETHRO-AI is an independent AI software platform in development preview. JANE is a specialized real estate AI assistant in preview branches only; it is not deployed in CASMIQ. Workflow Studio and Report Studio are planned / development initiatives with potential reuse beyond real estate. COMIQ is a separate product folder reserved for its future definition. Product status and technical claims must be verified before publication.
+
+| Product or initiative | Relationship to CASMIQ | Maturity (as of December 25, 2026) |
+|---|---|---|
+| [CASMIQ](casmiq/README.md) | Flagship product | Functional prototype / MVP in staging; pre-revenue |
+| [MJETHRO-AI](mjethro-ai/README.md) | Independent platform; possible future integration, proposed | Development preview |
+| JANE | Possible future CASMIQ-facing assistant, proposed | Preview branches only |
+| [Workflow Studio](workflow-studio/README.md) | Planned initiative | Planned / development |
+| [Report Studio](report-studio/README.md) | Planned initiative | Planned / development |
+| [COMIQ](comiq/README.md) | Separate product | Definition pending |
 
 Product documentation and release indexes belong in individual product directories. Source repositories remain separate.
