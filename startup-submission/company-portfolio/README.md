@@ -1,3 +1,3 @@
 # Company portfolio
 
-Company identity, vision, leadership and capabilities. Master content pending.
+[Expanded master portfolio](MASTER-PORTFOLIO.md). Founder profiles and evidence remain to be verified.
