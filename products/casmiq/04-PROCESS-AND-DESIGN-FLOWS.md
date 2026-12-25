@@ -6,7 +6,7 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.0 |
+| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
 | **Revision date** | December 25, 2026 |
 | **Documentation status** | First complete edition, for review by the product owner |
 | **Implementation status** | Business flows implemented. AI flows prototype or in development. Workflow Studio, generated analytics and matching flows proposed |
