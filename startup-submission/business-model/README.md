@@ -1,3 +1,3 @@
 # Business model
 
-Approved commercial overview without non-public financial details. Master content pending.
+[Expanded master business model](MASTER-BUSINESS-MODEL.md). Non-public financial assumptions are maintained separately.
