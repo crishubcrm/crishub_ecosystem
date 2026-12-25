@@ -3,7 +3,7 @@
 Status: proposed design baseline; implementation must be verified.
 
 ## Purpose
-Reusable intelligence engine; JANE is the CASMIQ-facing agent, not the engine itself.
+MJETHRO-AI is an independent, reusable intelligence platform, currently in development preview and not live in CASMIQ. JANE is a specialized real estate AI assistant in preview branches only; it is distinct from the engine. Any JANE or CASMIQ integration is proposed, not deployed.
 
 ## Personas
 Application integrators, business users through agents. Establish role-specific permissions, tasks, frequency and accessibility needs through interviews.
