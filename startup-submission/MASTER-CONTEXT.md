@@ -15,7 +15,6 @@ Present the existing application as the foundation for validating technology inn
 - **Workflow Studio**: configurable process automation technology; planned / development initiative, not a deployed production module.
 - **Report Studio**: configurable reporting and intelligent analytics technology; planned / development initiative, not a deployed production module.
 - **Intelligent matching**: cross-cutting opportunity; final ownership is not established.
-- **COMIQ**: separate product, definition pending.
 
 Real estate is the first market, not the boundary of the technology. Independent commercialization of reusable engines is a future opportunity, subject to validation.
 
