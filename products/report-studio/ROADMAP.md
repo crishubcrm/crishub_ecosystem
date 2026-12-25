@@ -1,3 +1,5 @@
+> Historical baseline. For current proposed design see [07-ROADMAP.md](07-ROADMAP.md).
+
 # Report Studio — Development roadmap
 
 Status: proposed sequencing; no committed dates or delivery claims.
