@@ -56,7 +56,6 @@ The two founders currently lead technology and sales and client engagement respe
 | JANE | Specialized customer-facing real estate AI assistant | **Preview Only** (preview branches); not commercially deployed |
 | Workflow Studio | Configurable process automation | **Planned** / development initiative |
 | Report Studio | Configurable reporting and analytics | **Planned** / development initiative |
-| COMIQ | Separate product | Definition pending |
 
 ### Verified milestones and current stage
 - CrisHub Solutions Inc. is incorporated in the Philippines (December 2026).
