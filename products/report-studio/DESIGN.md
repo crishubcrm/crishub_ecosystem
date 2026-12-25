@@ -1,3 +1,5 @@
+> Historical baseline. For current proposed design see [02-DESIGN-AND-SPECIFICATIONS.md](02-DESIGN-AND-SPECIFICATIONS.md).
+
 # Report Studio — Product design
 
 Status: proposed design baseline; implementation must be verified.
