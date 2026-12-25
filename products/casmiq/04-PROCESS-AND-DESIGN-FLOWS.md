@@ -748,14 +748,14 @@ flowchart TB
 
 ```mermaid
 flowchart TD
-    N["Customer's need in words or form"] -.-> R["Structured requirement"]
+    N["Customer's need in words or form"] -.-> R["Create query filters"]
     R -.-> CF{"Confirmed by agent?"}
     CF -. no .-> R
-    CF -. yes .-> H["Remove what cannot fit:<br/>unavailable, above ceiling, wrong type"]
+    CF -. yes .-> H["Run authorized query:<br/>leaves out unavailable,<br/>above ceiling, wrong type"]
     H -.-> Z{"Anything left?"}
     Z -. no .-> M["Near-misses with<br/>the failing condition"]
-    Z -. yes .-> S["Score by visible factors"]
-    S -.-> E["Ranked list: reasons,<br/>mismatches, unknowns"]
+    Z -. yes .-> S["AI analyzes the results"]
+    S -.-> E["Formatted recommendation:<br/>reasons, mismatches, unknowns"]
     E -.-> D{"Agent's decision"}
     D -. shortlist .-> V["Invite to viewing"]
     D -. "reject with reason" .-> F["Feedback"]
@@ -770,11 +770,11 @@ flowchart TD
 | **Actors** | Agent, optionally JANE |
 | **Inputs** | Requirement profile, property attributes, availability |
 | **Preconditions** | Structured and sufficiently complete data |
-| **Processing steps** | Confirm, filter, score, explain, decide, learn |
+| **Processing steps** | Create filters, confirm, query, analyze with AI, recommend, decide, collect feedback |
 | **Decisions** | Confirmed? Eligible? Shortlist? |
-| **Outputs** | Reasoned shortlist, feedback |
+| **Outputs** | Formatted, presentable recommendation with reasons, shortlist, feedback |
 | **Alternative paths** | Near-misses, reverse matching from property to customers |
-| **Error conditions** | Conflicting constraints, missing facts, availability changed after display |
+| **Error conditions** | Conflicting constraints, missing facts, availability changed after display, AI unavailable |
 | **Business value** | Intended: better first proposals |
 | **Implementation status** | Conceptual (CAS-MAT-02) |
 

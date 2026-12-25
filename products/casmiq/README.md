@@ -43,7 +43,7 @@ CASMIQ is a business operations application for sales organizations, first for p
 | Social media lead sources | Facebook and Instagram lead forms, messaging | Requires live verification |
 | JANE | Conversation beside the work | Prototype with scripted replies. Live connection in development |
 | Workflow Studio integration | Long-running processes | Planned |
-| Intelligent matching | Properties for a customer, with reasons | Conceptual |
+| Intelligent matching | Query filters, AI analysis and a presentable recommendation | Conceptual |
 
 The complete matrix is in [document 06](06-READINESS-AND-VALIDATION.md#3-capability-readiness-matrix).
 

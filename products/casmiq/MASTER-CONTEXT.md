@@ -119,7 +119,7 @@ PHP 8.2 or later with Laravel 12. TypeScript with React 18, React Router and Vit
 | **JANE** | The communicating agent that people talk to in CASMIQ | Prototype with scripted replies |
 | **Workflow Studio** | Configurable processes | Planned. Not the same as built-in rules |
 | **Report Studio** | Configurable analytics | In-app foundation, product planned |
-| **Intelligent matching** | Reasoned relation of needs and offers | Conceptual, ownership open |
+| **Intelligent matching** | Query filters from the need, AI analysis of the results, presentable recommendation | Conceptual, ownership open |
 | **Meta Lead Ads, Messenger, WhatsApp** | Lead and message channels | Built, tested with a simulation |
 | **Google Calendar** | One-way copy | Test mode |
 

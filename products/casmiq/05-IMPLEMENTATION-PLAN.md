@@ -48,7 +48,7 @@
 | Assistant changes | Existing forms and commands | Prefilled forms, idempotency keys |
 | Long-running processes | Events, requests, tasks | Process engine outside CASMIQ |
 | AI-written reports | Report definitions and dataset registry | Question to definition, evaluation |
-| Matching | Interests, qualification facts, property records | Requirement profile, attribute search, scoring |
+| Matching | Interests, qualification facts, property records | Requirement profile, attribute search, AI analysis and recommendation |
 | A second industry | Business modules | A solution module |
 
 ## 2. Existing foundation
@@ -256,13 +256,13 @@ Every work package has the same fields. "Acceptance" is what must be shown, not 
 | **Objective** | Explainable proposals of properties for a customer |
 | **Existing foundation** | Interests, qualification facts, property records |
 | **Requirements** | CAS-MAT-01, CAS-MAT-02 |
-| **Components** | Requirement profile, property attributes, search, scoring |
-| **Activities** | Interviews with agents, data model, attribute search, labelled examples, rule-based baseline, screen, feedback |
-| **Technical approach** | Hard constraints, visible weights, then evaluation of alternatives |
-| **Dependencies** | Pilot insight from WP-05, decision about projects as entities |
+| **Components** | Requirement profile, property attributes, query filters, AI analysis, recommendation view |
+| **Activities** | Interviews with agents, data model, attribute search, labelled examples, rule-based baseline, instruction and analysis with a model, recommendation format, screen, feedback |
+| **Technical approach** | Query filters decide eligibility, AI analyzes the returned records and recommends, a rule-based ranking is the baseline |
+| **Dependencies** | Pilot insight from WP-05, decision about projects as entities, a working AI connection (WP-07) for the analysis step |
 | **Integration requirements** | Capability for JANE after the function works in the application |
 | **Deliverables** | Requirement profile, search, evaluated prototype |
-| **Testing** | Reproducible scores, availability change, missing data, fairness review of factors |
+| **Testing** | Reproducible queries, reasons checked against records, availability change, missing data, fairness review of factors |
 | **Acceptance** | An agreed share of the first five results is judged relevant by agents on a labelled set |
 | **Risks** | Poor inventory data, hidden discrimination by proxies such as location |
 | **Unresolved** | Ownership, factors, data entry effort |
@@ -331,8 +331,9 @@ Every work package has the same fields. "Acceptance" is what must be shown, not 
 |---|---|
 | **Requirements** | Confirmed structured profile with priority (must, should) and unknown values |
 | **Candidate data** | Property attributes with completeness and last check |
-| **Processing** | Eligibility before ranking |
-| **Scoring** | Visible weights, configurable by the organization within limits |
+| **Processing** | Query filters decide eligibility before any AI analysis |
+| **Analysis** | AI compares the returned records with the need. It cannot add records |
+| **Presentation** | Formatted recommendation with order, reasons, mismatches and unknown values |
 | **Feedback** | Shortlist, rejection reason, viewing outcome |
 | **Evaluation** | Labelled set, baseline, periodic review |
 
