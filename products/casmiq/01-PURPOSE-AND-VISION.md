@@ -6,7 +6,7 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.0 |
+| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
 | **Revision date** | December 25, 2026 |
 | **Documentation status** | First complete edition, for review by the product owner |
 | **Implementation status** | Mixed: a working application (functional prototype and MVP) and a broader vision. Each statement is labelled |
@@ -116,7 +116,7 @@ These principles are visible in the way the application is built. They are liste
 | **JANE** | The communicating AI agent that people talk to while they work in CASMIQ | The agent experience is CASMIQ-specific. The intelligence is MJETHRO-AI | The interface is built with scripted replies and is off by default. A live connection is in development and has not been run end to end with the engine. JANE's own agent profile is an [unapproved draft](../mjethro-ai/06-READINESS-AND-VALIDATION.md) |
 | **Workflow Studio** | Design, execution and monitoring of configurable business processes | An independent CrisHub initiative | Not integrated. CASMIQ has its own built-in rule automation, which is a different and smaller thing |
 | **Report Studio** | Configurable reporting, business intelligence and AI-assisted analytics | An independent CrisHub initiative | A first in-app implementation already runs inside CASMIQ. The standalone, reusable product and its AI analytics are planned |
-| **Intelligent matching** | Relating customer needs to suitable properties, people or services | **Not decided.** This documentation set treats it as a CASMIQ capability built on reusable parts, and records ownership as an [open question](#9-open-questions) | No matching, scoring or recommendation logic exists. The data it would need partly exists |
+| **Intelligent matching** | Turning a need into query filters, having AI analyze the results, and presenting a qualified recommendation | **Not decided.** This documentation set treats it as a CASMIQ capability built on reusable parts, and records ownership as an [open question](#9-open-questions) | No matching, scoring or recommendation logic exists. The data it would need partly exists |
 
 **Why the names are kept apart.** A user talks to JANE. An engineer integrates MJETHRO-AI. A product owner may later license Workflow Studio or Report Studio to a business that has never heard of CASMIQ. Mixing the names hides which contract, permission boundary and release a statement is about.
 
@@ -260,9 +260,15 @@ The CASMIQ approach to AI rests on four mechanisms:
 
 The proposed direction separates three things that are often mixed: the **calculation** (performed by CASMIQ, defined once, authorized per viewer), the **composition** of a report (a declarative definition that a person or an assistant can write) and the **interpretation** (narrative that an AI may draft, labelled as such and tied to the figures). The first two exist in the in-app Report Studio. The third is planned. See [document 03, section 8](03-ARCHITECTURE-AND-TECHNOLOGY.md#8-reporting-and-analytics-architecture).
 
-### 4.7 Intelligent matching, explainable first
+### 4.7 Intelligent matching: filter, analyze, recommend
 
-The proposed matching approach starts with hard constraints and explainable scores over structured facts such as budget, area, type, size, timing and availability, records the feedback of the agent, and considers learned ranking only when real outcomes exist. **Status: conceptual.** Nothing in CASMIQ scores or recommends properties today.
+The owner's direction (December 25, 2026) describes matching as three steps:
+
+1. **Create the query filters.** The need, for example budget, area, type, size and timing, becomes data filters. They retrieve the right records and give the AI a proper instruction.
+2. **Analyze the results with AI.** The AI studies the records that the query returned, not the whole database and not its own general knowledge.
+3. **Recommend.** The AI acts as a qualified recommender and gives a formatted, presentable result.
+
+This set proposes safeguards around those steps: a person confirms the filters, availability and permissions are decided by the query and never by the AI, every reason refers to a value in a record, and the agent's feedback is kept to measure quality. **Status: conceptual.** Nothing in CASMIQ analyzes or recommends properties today.
 
 ### 4.8 One organization model for every size of customer
 
@@ -342,6 +348,8 @@ The documentation set answers seven questions about the product. The same questi
 | Question | Answer |
 |---|---|
 | Purpose and vision | Reach any authorized part of the application by conversation, without giving the assistant authority of its own |
+| Audience (decided December 25, 2026) | JANE is the agent for people who work in the sales CRM. It is not customer-facing |
+| Guiding principle | What matters most is that an agent has the skills appropriate for the user it serves. A customer-facing assistant would likely use different skills. Whether it would be JANE or a new agent is not decided |
 | Design and specifications | [CAS-AIA-01, CAS-AIA-02, CAS-AIA-04](02-DESIGN-AND-SPECIFICATIONS.md#39-ai-assistance) |
 | Architecture and technology | Interface, broker, delegated identity, capability catalog: [document 03, section 6](03-ARCHITECTURE-AND-TECHNOLOGY.md#6-ai-architecture) |
 | Process and flows | [Document 04, section 6](04-PROCESS-AND-DESIGN-FLOWS.md#6-ai-interaction-flows) |
@@ -377,13 +385,13 @@ The documentation set answers seven questions about the product. The same questi
 
 | Question | Answer |
 |---|---|
-| Purpose and vision | Help an agent find suitable properties for a customer, and suitable customers for a property, with reasons |
+| Purpose and vision | Help an agent find suitable properties for a customer, and suitable customers for a property, through query filters, AI analysis and a presentable recommendation ([section 4.7](#47-intelligent-matching-filter-analyze-recommend)) |
 | Design and specifications | [CAS-MAT-01 and CAS-MAT-02](02-DESIGN-AND-SPECIFICATIONS.md#310-intelligent-matching) |
 | Architecture and technology | [Document 03, section 6.5](03-ARCHITECTURE-AND-TECHNOLOGY.md#65-matching-architecture-proposed) |
 | Process and flows | [Document 04, section 9](04-PROCESS-AND-DESIGN-FLOWS.md#9-intelligent-matching-flows) |
 | Implementation plan | [WP-11](05-IMPLEMENTATION-PLAN.md#3-work-packages) |
 | Readiness and validation | Conceptual. Interests and qualification facts exist, structured requirements and attribute search do not |
-| Roadmap | Structured requirements, then rule-based matching, then evaluation of learned ranking |
+| Roadmap | Structured requirements and query filters, then AI analysis and recommendation measured against a simple rule-based baseline |
 
 ## 8. Long-term vision
 
@@ -412,8 +420,8 @@ The vision is direction, not commitment. The [roadmap](07-ROADMAP.md) classifies
 
 | # | Question | Why it matters |
 |---|---|---|
-| Q1 | Is JANE only an assistant for people who work inside CASMIQ, or also an assistant for buyers? Ecosystem guidance elsewhere in this repository calls JANE "customer-facing", while the current product brief describes the agent that users communicate with inside CASMIQ. This set follows the brief | Different identity, privacy and safety designs |
-| Q2 | Who owns intelligent matching: CASMIQ, MJETHRO-AI or a separate technology? | Decides contracts, licensing and data flow |
+| Q1 | If a customer-facing assistant is built, is it JANE with different skills or a new agent? JANE's present audience is [decided](#72-jane-integration): people who work in the sales CRM | Different identity, privacy and safety designs |
+| Q2 | Who owns intelligent matching: CASMIQ, MJETHRO-AI or a separate technology? How it works is [described](#47-intelligent-matching-filter-analyze-recommend); the owning product is not decided | Decides contracts, licensing and data flow |
 | Q3 | What are the plans, prices and trial terms? | Required before commercial launch. No price is implied anywhere in this set |
 | Q4 | Which second industry would be the first test of reuse? | Turns a design property into evidence |
 | Q5 | Which outcomes will the first pilots measure, and from which baseline? | Turns intended value into demonstrated value |

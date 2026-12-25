@@ -6,7 +6,7 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.0 |
+| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
 | **Revision date** | December 25, 2026 |
 | **Documentation status** | First complete edition, for review by the product owner |
 | **Implementation status** | 30 of 41 capabilities implemented on the main line. None in customer production |
@@ -948,19 +948,19 @@ flowchart TB
 |---|---|
 | **Purpose** | Propose suitable properties for a customer, or suitable customers for a property, with reasons that an agent can check. |
 | **Actors** | Agents, managers, JANE as a channel. |
-| **Functional behaviour** | Proposed: rank eligible properties by an explainable score, show reasons and mismatches, let the agent shortlist or reject with a reason, and re-run when price, availability or needs change. |
+| **Functional behaviour** | Direction set by the owner: create query filters from the need, let AI analyze the results, and act as a qualified recommender with a formatted, presentable result. Proposed details: show reasons and mismatches, let the agent shortlist or reject with a reason, and re-run when price, availability or needs change. |
 | **Inputs** | A structured requirement profile, property attributes, availability, earlier feedback. |
-| **Outputs** | A ranked list with reasons, a shortlist, feedback data. |
+| **Outputs** | A presentable recommendation: the filters used, the recommended records in order, reasons, mismatches and unknown values. Also a shortlist and feedback data. |
 | **Preconditions** | Structured requirements, attribute search and enough complete property records. |
 | **Business rules** | Proposed: hard constraints first. Unavailable property is never proposed as available. Missing data is shown as unknown and not as a mismatch. Protected characteristics and proxies for them are not used. The agent decides what to send. |
-| **Processing** | Proposed: filter, score by weighted factors, explain, present, collect feedback. Learned ranking only after evaluation against the rule-based baseline. |
+| **Processing** | Proposed: build and confirm the filters, run the authorized query, give the AI the results with a clear instruction, check its reasons against the records, present, collect feedback. A simple rule-based ranking serves as the baseline for evaluation. |
 | **Data** | Requirement profile, match result, feedback. None exist. |
 | **Constraints** | **Nothing is implemented.** Ownership between CASMIQ and MJETHRO-AI is undecided. |
 | **Dependencies** | CAS-MAT-01, CAS-REA-01, CAS-AIA-02 as an optional channel. |
 | **Permissions** | Proposed: only records that the person may read take part. |
-| **Error conditions** | Proposed: too few facts, no eligible property, conflicting constraints. |
+| **Error conditions** | Proposed: too few facts, no eligible property, conflicting constraints, AI unavailable (the filtered list is shown without a recommendation). |
 | **Alternative scenarios** | No match: the closest near-misses with the constraint that failed. |
-| **Acceptance criteria** | Proposed: every result can be recomputed by hand from the shown factors. Agents judge an agreed share of the top results as relevant in a labelled test set. |
+| **Acceptance criteria** | Proposed: the same filters return the same records. No recommendation contains a record that the query did not return. Every reason can be checked against a value in the record. The AI performs better than the rule-based baseline. Agents judge an agreed share of the top results as relevant in a labelled test set. |
 
 ### 3.11 Documents and data exchange
 
@@ -1411,8 +1411,8 @@ Pipeline stages, picklists, routing, pools, request types and approvers, automat
 | **Actors** | Agent, optionally JANE |
 | **Preconditions** | Structured requirements and property attributes (do not exist yet) |
 | **Inputs** | "Townhouse in Cavite, up to a stated budget, three bedrooms, ready for occupancy" |
-| **Interaction and system behaviour** | Proposed: requirements are confirmed, unavailable units are excluded, the rest is ranked with reasons, the agent selects and invites the customer to a viewing |
-| **Outputs** | Proposed: a shortlist with reasons |
+| **Interaction and system behaviour** | Proposed: the sentence becomes query filters, the agent confirms them, unavailable units are excluded, AI analyzes the remaining units and recommends with reasons, the agent selects and invites the customer to a viewing |
+| **Outputs** | Proposed: a formatted, presentable recommendation with reasons |
 | **Alternative scenarios** | Proposed: nothing fits, near-misses are shown with the failing condition |
 | **Business value** | Intended: broader and more consistent use of the inventory |
 | **Status** | Conceptual. Today the agent searches properties by text and availability and records interests |

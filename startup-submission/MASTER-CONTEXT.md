@@ -11,7 +11,7 @@ Present the existing application as the foundation for validating technology inn
 ## Product identities and maturity
 - **CASMIQ**: flagship real estate sales CRM SaaS and the application foundation for validation. Current stage: functional prototype / MVP in staging at [staging.casmiq.uk](https://staging.casmiq.uk) (planned production address: app.casmiq.uk); pre-revenue.
 - **MJETHRO-AI (MJETHRO Intelligence)**: independent AI software platform in development preview. It is not live in CASMIQ. The intended design keeps the engine transparent to ordinary users.
-- **JANE**: specialized customer-facing real estate AI assistant in preview branches only. It is not deployed in CASMIQ and is not commercially deployed. A future JANE experience inside CASMIQ is proposed.
+- **JANE**: AI agent for people who work in the sales CRM, in preview branches only. It is not customer-facing, and the agent for a possible customer-facing assistant is not decided. It is not deployed in CASMIQ and is not commercially deployed. A future JANE experience inside CASMIQ is proposed.
 - **Workflow Studio**: configurable process automation technology; planned / development initiative, not a deployed production module.
 - **Report Studio**: configurable reporting and intelligent analytics technology; planned / development initiative, not a deployed production module.
 - **Intelligent matching**: cross-cutting opportunity; final ownership is not established.

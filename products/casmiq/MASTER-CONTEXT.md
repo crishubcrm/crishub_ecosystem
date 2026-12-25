@@ -6,7 +6,7 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.0 |
+| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
 | **Revision date** | December 25, 2026 |
 | **Documentation status** | First complete edition, for review by the product owner |
 | **Implementation status** | Functional prototype and MVP, pre-revenue, staging with synthetic data |
@@ -119,7 +119,7 @@ PHP 8.2 or later with Laravel 12. TypeScript with React 18, React Router and Vit
 | **JANE** | The communicating agent that people talk to in CASMIQ | Prototype with scripted replies |
 | **Workflow Studio** | Configurable processes | Planned. Not the same as built-in rules |
 | **Report Studio** | Configurable analytics | In-app foundation, product planned |
-| **Intelligent matching** | Reasoned relation of needs and offers | Conceptual, ownership open |
+| **Intelligent matching** | Query filters from the need, AI analysis of the results, presentable recommendation | Conceptual, ownership open |
 | **Meta Lead Ads, Messenger, WhatsApp** | Lead and message channels | Built, tested with a simulation |
 | **Google Calendar** | One-way copy | Test mode |
 
@@ -160,7 +160,7 @@ Short term: consolidate and prove. Medium term: assist and configure. Long term:
 
 ## 19. Open product questions
 
-The most important: JANE's audience (Q1), owner of matching (Q2), plans and prices (Q3), scope of the first release (Q20), pilot and baseline (Q25), response target and conversion definition (Q6, Q7), AI provider and data position (Q13). Each primary document lists its own questions. The numbers are unique in the set.
+The most important: agent for a possible customer-facing assistant (Q1), owner of matching (Q2), plans and prices (Q3), scope of the first release (Q20), pilot and baseline (Q25), response target and conversion definition (Q6, Q7), AI provider and data position (Q13). Each primary document lists its own questions. The numbers are unique in the set.
 
 ## 20. Primary documents
 

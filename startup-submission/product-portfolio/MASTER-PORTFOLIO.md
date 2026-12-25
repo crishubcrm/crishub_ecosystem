@@ -147,7 +147,7 @@ CASMIQ owns industry-facing application experiences. The proposed reusable engin
 ## 7. MJETHRO-AI and JANE — separate and preview initiatives
 *Maturity: MJETHRO-AI is an independent platform in development preview. JANE exists in preview branches only. Neither is deployed in CASMIQ.*
 ### Product identity
-MJETHRO-AI (MJETHRO Intelligence) is an independent, reusable AI software platform, currently in development preview. JANE is a specialized customer-facing real estate AI assistant that exists in preview branches only and is not commercially deployed. The design intent is that JANE, or other future agents, could use MJETHRO-AI, and that a JANE experience could later be offered inside CASMIQ. These integrations are proposed and are not live. The underlying engine is intended to be transparent to users.
+MJETHRO-AI (MJETHRO Intelligence) is an independent, reusable AI software platform, currently in development preview. JANE is the AI agent for people who work in the sales CRM. It is not customer-facing, exists in preview branches only and is not commercially deployed. The design intent is that JANE, or other future agents, could use MJETHRO-AI, and that a JANE experience could later be offered inside CASMIQ. These integrations are proposed and are not live. The underlying engine is intended to be transparent to users.
 
 ### Opportunity
 General-purpose chat interfaces may not know the user's business context or have authorized application tools. Natural-language interaction becomes operationally valuable when grounded in relevant information and connected to validated business actions.

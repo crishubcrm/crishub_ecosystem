@@ -39,6 +39,7 @@ Implemented, Prototype, In development, Planned, Conceptual, Requires verificati
 
 - **CASMIQ** in capitals. Positioning: "Intelligent business operations, starting with real estate."
 - **MJETHRO-AI** is the engine. **JANE** is the agent that people talk to. Do not exchange them.
+- JANE serves people who work in the sales CRM. Do not call it customer-facing. The agent for a possible customer-facing assistant is not decided.
 - **Built-in automation** is not **Workflow Studio**. The **in-app Report Studio** is not the standalone **Report Studio** product.
 - Do not call keyword matching, rules or templates "AI".
 

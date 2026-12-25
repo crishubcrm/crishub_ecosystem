@@ -6,7 +6,7 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.0 |
+| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
 | **Revision date** | December 25, 2026 |
 | **Documentation status** | First complete edition, for review by the product owner |
 | **Implementation status** | The application architecture is as-built. AI connection in development. Workflow, analytics product and matching are proposed |
@@ -388,18 +388,22 @@ A reply contains text, references to presentations and proposals. It cannot cont
 
 ```mermaid
 flowchart TB
-    RQ["Structured requirement<br/>confirmed by a person"] --> HC["Hard constraints<br/>availability, budget ceiling, type, area"]
-    INV["Property attributes"] --> HC
-    HC --> SC["Explainable scoring<br/>weights visible"]
-    SC --> EX["Reasons, mismatches,<br/>unknown values"]
-    EX --> AG["Agent decides"]
+    RQ["Customer's need"] --> QF["Step 1: Query filters<br/>confirmed by a person"]
+    QF --> DQ["Authorized data query<br/>availability, budget ceiling, type, area"]
+    INV["Property attributes"] --> DQ
+    QF --> IN["Instruction for the AI"]
+    DQ --> AN["Step 2: AI analyzes<br/>the returned records"]
+    IN --> AN
+    AN --> CK["Reasons checked<br/>against the records"]
+    CK --> RC["Step 3: formatted recommendation<br/>reasons, mismatches, unknown values"]
+    RC --> AG["Agent decides"]
     AG --> FB["Feedback and outcome"]
-    FB --> EV["Evaluation set"]
-    EV -. "only if better than the baseline" .-> LR["Learned ranking"]
-    LR -.-> SC
+    FB --> EV["Evaluation against<br/>a rule-based baseline"]
 ```
 
-Language understanding (turning a sentence into a proposed requirement) could be supplied by MJETHRO-AI. Eligibility and availability must be calculated by CASMIQ. Whether scoring belongs to CASMIQ or to a reusable service is [open](#13-open-questions).
+The three steps are the owner's direction. The confirmation, the check and the evaluation are proposed safeguards. The filters have two uses: they select the data and they shape the instruction, so the AI works on a small, relevant and authorized set of records.
+
+Eligibility, availability and permissions must be calculated by CASMIQ in the query, because CASMIQ holds the records. Language understanding and analysis need an AI model, which MJETHRO-AI could supply. Which product owns the matching function as a whole is [open](#13-open-questions).
 
 ### 6.6 AI risk controls
 
@@ -672,14 +676,14 @@ Decisions with status **Accepted** have been accepted by the product owner in th
 - **Trade-offs:** some manual work remains.
 - **Status:** Working.
 
-### AD-13 Matching starts explainable
+### AD-13 Matching filters first, then AI analyzes and recommends
 
-- **Context:** no outcome data exist.
-- **Approach:** constraints and visible weights first, learned ranking only against a baseline.
-- **Alternatives:** embeddings or a language model as the ranker from the start.
-- **Rationale:** agents must be able to defend a proposal to a customer.
-- **Trade-offs:** needs structured data entry.
-- **Status:** Proposed.
+- **Context:** no outcome data exist. The owner set the direction on December 25, 2026: query filters, AI analysis of the results, and a qualified, presentable recommendation.
+- **Approach:** the query decides which records are eligible. AI analyzes only those records and explains its recommendation. A simple rule-based ranking is kept as the baseline.
+- **Alternatives:** visible weights as the only ranking (an earlier proposal in this set); a language model or embeddings searching the whole inventory without filters.
+- **Rationale:** filters keep the result authorized and relevant, and AI can weigh facts that fixed weights miss. Agents must be able to defend a recommendation to a customer.
+- **Trade-offs:** needs structured data entry. AI analysis adds cost, response time and variation, and its reasons must be checked.
+- **Status:** Direction set, details proposed. Not built.
 
 ### AD-14 Tests on the real database engine, without hosted CI
 

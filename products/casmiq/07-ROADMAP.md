@@ -6,7 +6,7 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.0 |
+| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
 | **Revision date** | December 25, 2026 |
 | **Documentation status** | First complete edition, for review by the product owner |
 | **Implementation status** | Direction with classification. No dates or delivery commitments |
@@ -63,7 +63,7 @@ flowchart TB
         M1["JANE read-only,<br/>then confirmed changes"]
         M2["Workflow Studio pilot"]
         M3["Report Studio contract,<br/>AI-assisted reports"]
-        M4["Structured requirements,<br/>rule-based matching"]
+        M4["Query filters, AI analysis<br/>and recommendation"]
     end
     subgraph L["Long term: extend"]
         L1["Second industry"]
@@ -105,7 +105,7 @@ flowchart TB
 | Report Studio | Stable dataset contract, scheduled delivery, server files | Approved direction, details proposed | WP-10 |
 | AI-assisted reporting | Question to definition, labelled interpretation | Research | WP-10 |
 | Matching foundation | Requirement profile, attribute search, project entity | Proposed | WP-11 |
-| Rule-based matching | Explainable shortlist and feedback | Research | WP-11 |
+| AI matching and recommendation | AI analyzes the filtered results and gives a presentable recommendation, measured against a rule-based baseline | Research | WP-11 |
 | Custom roles | Roles for each organization within limits | Approved for later | WP-06 follow-up |
 | Outbound messaging | Provider plugins with consent and human control | Approved for later | After WP-04 |
 | Google services | Drive first, then mail and sheets | Approved for later | After WP-02 |
@@ -125,7 +125,7 @@ flowchart TB
 | Independent Workflow Studio | Processes across applications | Conceptual for CASMIQ |
 | Learned ranking and forecasting | Only with outcomes and a baseline | Research |
 | Proactive assistance | JANE points out changes within rules chosen by the user | Conceptual |
-| Assistant for buyers | Separate identity, privacy and safety design | Conceptual, see Q1 |
+| Assistant for buyers | Skills suited to customers, with separate identity, privacy and safety design. JANE or a new agent: not decided | Conceptual, see Q1 |
 | Multi-language interface | Beginning with the languages of the pilot | Proposed |
 
 ## 7. Technology evolution
@@ -205,7 +205,7 @@ Version and date, revision, functions, database changes, compatibility, tests wi
 |---|---|---|---|---|
 | Real estate first on a general core | Consolidation of source lines | Phase order A to F | AI-assisted report composition | Second industry solution |
 | One installation per customer | Production qualification | Controlled pilot plan | AI interpretation of figures | Assistant for buyers |
-| CASMIQ as authority for ownership | Live provider preparation | Mandatory release gate | Rule-based matching quality | Proactive assistance |
+| CASMIQ as authority for ownership | Live provider preparation | Mandatory release gate | Quality of AI recommendations | Proactive assistance |
 | Report Studio in the application first | Self-service entry | Workflow Studio pilot | Learned ranking and forecast | Processes across applications |
 | Custom roles, commission module, outbound messaging, Google services, billing, remote plugins (all later) | JANE live connection with synthetic data | Confirmed changes by conversation, requirement profile, project entity, languages | Language quality in mixed Filipino and English | Independent commercial components |
 
