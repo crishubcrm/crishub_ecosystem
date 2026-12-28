@@ -6,11 +6,11 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
-| **Revision date** | December 25, 2026 |
+| **Document version** | 1.2 (Workflow Studio's own status corrected to development preview; 1.1 recorded the owner decisions of December 25, 2026) |
+| **Revision date** | December 29, 2026 |
 | **Documentation status** | First complete edition, for review by the product owner |
 | **Implementation status** | Mixed: a working application (functional prototype and MVP) and a broader vision. Each statement is labelled |
-| **Source revision** | Main `57b1a82`, self-service line `e2a2491`, candidate line `742c2df` ([explanation](README.md#source-revisions)) |
+| **Source revision** | Main `57b1a82`, self-service line `e2a2491`, candidate line `742c2df` ([explanation](README.md#source-revisions)). Workflow Studio status: platform main `0ad0f49`, see its [readiness record](../workflow-studio/06-READINESS-AND-VALIDATION.md) |
 | **Evidence** | Source structure, module manifests, decision records and tests of the CASMIQ repository. Value statements are intentions and have not been measured |
 | **Related documents** | [README](README.md) · [02](02-DESIGN-AND-SPECIFICATIONS.md) · [03](03-ARCHITECTURE-AND-TECHNOLOGY.md) · [04](04-PROCESS-AND-DESIGN-FLOWS.md) · [05](05-IMPLEMENTATION-PLAN.md) · [06](06-READINESS-AND-VALIDATION.md) · [07](07-ROADMAP.md) · [Master context](MASTER-CONTEXT.md) |
 | **Open questions** | Last section of this document |
