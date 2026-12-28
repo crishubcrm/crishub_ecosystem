@@ -366,7 +366,7 @@ The documentation set answers seven questions about the product. The same questi
 | Architecture and technology | Event outbox, rule runner, allow-listed actions, proposed process engine contract: [document 03, section 7](03-ARCHITECTURE-AND-TECHNOLOGY.md#7-workflow-architecture) |
 | Process and flows | [Document 04, section 7](04-PROCESS-AND-DESIGN-FLOWS.md#7-workflow-execution-flows) |
 | Implementation plan | [WP-09](05-IMPLEMENTATION-PLAN.md#3-work-packages) |
-| Readiness and validation | Built-in rules implemented. Workflow Studio is planned |
+| Readiness and validation | Built-in rules implemented. Workflow Studio is a separate platform in development preview, and its connection to CASMIQ is planned |
 | Roadmap | Integration contract, pilot process, then designer |
 
 ### 7.4 Generative analytics

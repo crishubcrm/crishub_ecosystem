@@ -53,7 +53,7 @@ The complete matrix is in [document 06](06-READINESS-AND-VALIDATION.md#3-capabil
 |---|---|
 | [MJETHRO-AI](../mjethro-ai/README.md) | Reusable AI engine behind JANE. Integration in development |
 | JANE | The agent that people communicate with inside CASMIQ. Uses MJETHRO-AI |
-| [Workflow Studio](../workflow-studio/README.md) | Configurable business processes. Planned |
+| [Workflow Studio](../workflow-studio/README.md) | Configurable business processes. Separate platform in development preview. Integration planned |
 | [Report Studio](../report-studio/README.md) | Configurable reporting and AI-assisted analytics. A first in-app implementation exists in CASMIQ |
 
 The commercial narrative is maintained in the [startup submission](../../startup-submission/README.md), not here.

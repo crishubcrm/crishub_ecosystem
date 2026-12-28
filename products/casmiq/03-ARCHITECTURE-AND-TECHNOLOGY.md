@@ -65,7 +65,8 @@ flowchart TB
 | Provider integrations | **Existing**, tested with simulated providers |
 | JANE broker with delegated identity | **In development**, unmerged |
 | MJETHRO-AI connection | **In development** on both sides, contract version 1 written, each side tested only against a simulation of the other |
-| Workflow Studio, Report Studio as separate products | **Planned** |
+| Workflow Studio connection | **Planned**. Workflow Studio itself is a separate platform in development preview |
+| Report Studio as a separate product | **Planned** |
 
 ### 1.1 Architecture in five sentences
 
@@ -455,7 +456,7 @@ flowchart LR
         CMD["Capability API"]
         HT["Tasks and requests"]
     end
-    subgraph WS["Workflow Studio (planned)"]
+    subgraph WS["Workflow Studio (development preview, connection planned)"]
         DS["Designer and versions"] --> EN["Process engine"]
         EN --> MON["Monitoring"]
     end

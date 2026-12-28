@@ -75,7 +75,7 @@ Agents (including independent agents), team leaders, sales managers, brokers and
 | Engagement | CAS-ENG-01 to 04 | Implemented. Messaging needs live verification (04) |
 | Sales | CAS-DEA-01, 02 | Implemented |
 | Real estate | CAS-REA-01 to 04 | Implemented |
-| Workflow | CAS-REQ-01, CAS-WFL-01, 02 | Requests and rules implemented. Workflow Studio planned (WFL-02) |
+| Workflow | CAS-REQ-01, CAS-WFL-01, 02 | Requests and rules implemented. Workflow Studio integration planned (WFL-02) |
 | Reporting | CAS-RPT-01 to 04 | Implemented in the application. Product and AI analytics planned (04) |
 | AI assistance | CAS-AIA-01 to 04 | Interface prototype (01), live connection in development (02), summary prototype (03), confirmed changes in development (04) |
 | Matching | CAS-MAT-01, 02 | Interests implemented (01). Matching conceptual (02) |
@@ -117,7 +117,7 @@ PHP 8.2 or later with Laravel 12. TypeScript with React 18, React Router and Vit
 |---|---|---|
 | **MJETHRO-AI** | Reusable AI engine behind the scenes | Integration in development, contract version 1, simulated on both sides. See its [master context](../mjethro-ai/MASTER-CONTEXT.md) |
 | **JANE** | The communicating agent that people talk to in CASMIQ | Prototype with scripted replies |
-| **Workflow Studio** | Configurable processes | Planned. Not the same as built-in rules |
+| **Workflow Studio** | Configurable processes | Separate platform in development preview. Integration planned, not connected. Not the same as built-in rules |
 | **Report Studio** | Configurable analytics | In-app foundation, product planned |
 | **Intelligent matching** | Query filters from the need, AI analysis of the results, presentable recommendation | Conceptual, ownership open |
 | **Meta Lead Ads, Messenger, WhatsApp** | Lead and message channels | Built, tested with a simulation |

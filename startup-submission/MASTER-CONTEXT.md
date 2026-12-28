@@ -12,7 +12,7 @@ Present the existing application as the foundation for validating technology inn
 - **CASMIQ**: flagship real estate sales CRM SaaS and the application foundation for validation. Current stage: functional prototype / MVP in staging at [staging.casmiq.uk](https://staging.casmiq.uk) (planned production address: app.casmiq.uk); pre-revenue.
 - **MJETHRO-AI (MJETHRO Intelligence)**: independent AI software platform in development preview. It is not live in CASMIQ. The intended design keeps the engine transparent to ordinary users.
 - **JANE**: AI agent for people who work in the sales CRM, in preview branches only. It is not customer-facing, and the agent for a possible customer-facing assistant is not decided. It is not deployed in CASMIQ and is not commercially deployed. A future JANE experience inside CASMIQ is proposed.
-- **Workflow Studio**: configurable process automation technology; planned / development initiative, not a deployed production module.
+- **Workflow Studio**: configurable process automation technology; a separate platform in development preview. It is not in production, has no customers and is not connected to CASMIQ. Evidence and limits: [Workflow Studio documentation](../products/workflow-studio/README.md).
 - **Report Studio**: configurable reporting and intelligent analytics technology; planned / development initiative, not a deployed production module.
 - **Intelligent matching**: cross-cutting opportunity; final ownership is not established.
 

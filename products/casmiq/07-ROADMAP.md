@@ -47,7 +47,7 @@ There are **no dates**, because none have been approved. "Short", "medium" and "
 - A functional property sales application with 41 documented capabilities, 30 of them implemented on the main line.
 - Two unmerged lines with self-service functions and the live assistant connection.
 - A staging environment with synthetic data. A production qualification installation is in preparation. No customer production.
-- Ecosystem technologies at different stages: MJETHRO-AI in development preview, JANE as an interface prototype in CASMIQ, Report Studio with an in-app foundation, Workflow Studio planned.
+- Ecosystem technologies at different stages: MJETHRO-AI in development preview, JANE as an interface prototype in CASMIQ, Report Studio with an in-app foundation, Workflow Studio as a separate platform in development preview, not connected to CASMIQ.
 
 ## 3. Roadmap overview
 

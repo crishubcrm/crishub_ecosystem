@@ -25,7 +25,8 @@ The product portfolio is a marketing-oriented technology white paper, not a thes
 | CASMIQ | Flagship real estate sales CRM SaaS; functional prototype / MVP in staging at [staging.casmiq.uk](https://staging.casmiq.uk); pre-revenue |
 | MJETHRO-AI | Independent AI software platform in development preview |
 | JANE | Specialized real estate AI assistant in preview branches only |
-| Workflow Studio and Report Studio | Planned / development initiatives |
+| Workflow Studio | Separate workflow automation platform in development preview; not in production and not connected to CASMIQ |
+| Report Studio | Planned / development initiative |
 | Startup Philippines registration | Submitted; pending validation |
 
 ## Maturity labels used in these masters

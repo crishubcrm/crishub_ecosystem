@@ -133,6 +133,6 @@ Focus on reliable daily operations, clear value realization, usable workflows an
 | Scope expansion | Prioritize the initial real estate market |
 
 ## Future ecosystem upside (outside current CASMIQ scope)
-MJETHRO-AI is an independent AI software platform in development preview. JANE is a real estate AI assistant in preview branches only. Workflow Studio and Report Studio are planned / development initiatives. If these mature and are validated, they could later support additional capabilities, add-ons or applications in other industries. None of them is part of CASMIQ's current revenue model, and none is a deployed CASMIQ production capability.
+MJETHRO-AI is an independent AI software platform in development preview. JANE is a real estate AI assistant in preview branches only. Workflow Studio is a separate workflow automation platform in development preview. Report Studio is a planned / development initiative. If these mature and are validated, they could later support additional capabilities, add-ons or applications in other industries. None of them is part of CASMIQ's current revenue model, and none is a deployed CASMIQ production capability.
 
 Detailed financial projections, funding applications and internal commercial assumptions are maintained separately in the [non-public ecosystem](https://github.com/crishubcrm/crishub_ecosystem_private).
