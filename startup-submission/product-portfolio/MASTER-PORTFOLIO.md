@@ -13,7 +13,7 @@
    - Prototype evidence and demo reference
    - Target market and competitive landscape
 4. MJETHRO-AI and JANE (separate and preview initiatives)
-5. Workflow Studio (planned initiative)
+5. Workflow Studio (separate platform, development preview)
 6. Report Studio (planned initiative)
 7. Integrated innovation and intelligent matching (proposed)
 8. Product and technical readiness
@@ -36,7 +36,7 @@ CASMIQ is CrisHub Solutions Inc.'s flagship **real estate sales CRM SaaS** for P
 | AI adviser (reading, drafting, approval window) | In development; not shown as a released capability |
 | Next commercial step | Structured 60-day pilots with Philippine real estate sales teams (planned) |
 
-**Separate and future initiatives.** MJETHRO-AI is an independent AI software platform in development preview. JANE is a real estate AI assistant in preview branches only. Workflow Studio and Report Studio are planned / development initiatives. They are described later in this portfolio as architectural vision, not as deployed CASMIQ capabilities.
+**Separate and future initiatives.** MJETHRO-AI is an independent AI software platform in development preview. JANE is a real estate AI assistant in preview branches only. Workflow Studio is a separate workflow automation platform in development preview; it is not in production and not connected to CASMIQ. Report Studio is a planned / development initiative. They are described later in this portfolio as separate technologies and architectural vision, not as deployed CASMIQ capabilities.
 
 ## 2. Executive overview and company introduction
 Business applications typically provide predefined interfaces, processes and reports. Users must navigate features, interpret information, coordinate activities and decide what to do next. CrisHub aims to progressively integrate intelligence into these activities through CASMIQ, its flagship intelligent business operations platform.
@@ -75,7 +75,7 @@ flowchart TD
  C --> W[Operational workspace]
  C --> R[Business insights]
  J -.-> M[MJETHRO-AI - development preview, separate platform]
- W -.-> F[Workflow Studio - planned]
+ W -.-> F[Workflow Studio - development preview, separate platform]
  R -.-> S[Report Studio - planned]
  M --> B[Shared business services]
  F --> B
@@ -113,7 +113,7 @@ Labels follow the December 2026 working Startup Portfolio: *Live on the demo*, *
 | Learning from pilot results | CASMIQ | Planned |
 | MJETHRO-AI (MJETHRO Intelligence) | Separate platform | Development Preview (separate platform); not live in CASMIQ |
 | JANE | Separate assistant | Preview Only (preview branches); not deployed in CASMIQ |
-| Workflow Studio | Planned initiative | Planned / development |
+| Workflow Studio | Separate platform | Development Preview (separate platform); not in production, not connected to CASMIQ |
 | Report Studio | Planned initiative | Planned / development |
 | Intelligent matching | Ownership open | Planned / Proposed |
 
@@ -196,23 +196,37 @@ In this illustration, JANE interprets the question, retrieves authorized custome
 Measure intent accuracy, authorized task success, permission enforcement, task time, response quality and cost. Compare against manual navigation. Future agents in customer service or operations could reuse the engine if integration boundaries are established. MJETHRO-AI remains in development preview and JANE in preview branches only.
 
 ## 8. Workflow Studio — Business software that adapts to the way you work
-*Maturity: planned / development initiative; not a deployed CASMIQ module.*
+*Maturity: development preview; a separate platform, not in production and not connected to CASMIQ.*
+### Current state
+Status as of December 25, 2026, tested in development with sample data only. There are no customers and no measured business results.
+
+| Works in development | Not working yet |
+|---|---|
+| Editing a process in the browser, checking it and publishing it as an unchangeable version | Starting work from a business event, a schedule or a form |
+| Running a published version reliably, including recovery after an interruption | Enforcing who is assigned, and escalating late work |
+| Human tasks and approvals, through the service | Studio screens for runs, tasks, approvals and reports, which show simulated data |
+| Three actions: a table report, a file upload to Google Drive (tested with a stand-in, not the live service) and a query of sample customer records | AI-assisted steps, and connections to CASMIQ, MJETHRO-AI, JANE and Report Studio, which are proposed |
+
+The full record is in the [Workflow Studio documentation](../../products/workflow-studio/README.md) and its [readiness and validation](../../products/workflow-studio/06-READINESS-AND-VALIDATION.md).
+
 ### Opportunity and approach
 Organizations in the same industry may follow different procedures. Fixed software behavior can require developer intervention for process changes. Workflow Studio aims to enable authorized users to configure supported processes within controlled application boundaries.
 
-### Proposed architecture
+### Target architecture
+This is the intended design. Event and schedule starts and AI-assisted steps are not built yet.
+
 ```mermaid
 flowchart TD
  D[Visual workflow designer] --> V[Validated versioned definition]
- E[Business event or schedule] --> X[Execution engine]
+ E[Business event or schedule - planned] -.-> X[Execution engine]
  V --> X
  X --> C{Condition}
  C --> A[Authorized business action]
  C --> H[Human approval]
- C --> I[AI-assisted step]
+ C -.-> I[AI-assisted step - planned]
  A --> L[Execution history]
  H --> L
- I --> L
+ I -.-> L
 ```
 
 ### IPO
@@ -223,11 +237,13 @@ flowchart TD
 ### Major innovations and engineering touchpoints
 Visual configuration should represent events, conditions, decisions and actions without requiring source-code changes for supported variations. Event-driven execution responds to record changes or schedules. Version definitions, validate configuration and explore simulation before activation. Track execution state, retries, failure handling and duplicate-action prevention. Human approvals preserve judgment and accountability. AI-assisted steps may interpret unstructured information or propose actions, while deterministic rules govern critical decisions. Audit and monitoring should explain what ran, why and with what outcome.
 
-### Demonstration (illustrative)
-A new inquiry triggers a configured follow-up period. If contacted, complete the workflow; otherwise notify the assigned agent and escalate unresolved work according to organizational policy. Test both branches, failure behavior and execution history. Existing built-in CASMIQ workflows are distinct from the proposed self-service designer.
+### Demonstration
+**Executed in development.** A process with one amount limit and one approver ran through the service with sample data, and open cases stayed on their original version after a new version was published. The steps and observed results are in the [demonstration record](../../products/workflow-studio/06-READINESS-AND-VALIDATION.md#demo-1-conditional-approval).
+
+**Illustrative, not yet possible.** A new inquiry triggers a configured follow-up period. If contacted, complete the workflow; otherwise notify the assigned agent and escalate unresolved work according to organizational policy. Test both branches, failure behavior and execution history. Existing built-in CASMIQ workflows are distinct from Workflow Studio.
 
 ### Value and validation
-Potential benefits: fewer manual steps, more consistent processes, less developer dependency and clearer accountability. Measure execution reliability, configuration effort, manual steps removed and escalation accuracy. Future applications include service requests, onboarding and administrative approvals. Verify current development status.
+Potential benefits: fewer manual steps, more consistent processes, less developer dependency and clearer accountability. Measure execution reliability, configuration effort, manual steps removed and escalation accuracy. Future applications include service requests, onboarding and administrative approvals.
 
 ## 9. Report Studio — From business questions to actionable insights
 *Maturity: planned / development initiative; not a deployed CASMIQ module.*
@@ -289,7 +305,7 @@ Use actual screenshots of agent and manager workspaces, lead capture, follow-up,
 | Built-in workflows and reporting | Previously documented; revalidate |
 | MJETHRO-AI | Independent platform in development preview; not live in CASMIQ |
 | JANE | Preview branches only; not deployed in CASMIQ |
-| Self-service Workflow Studio | Planned / development initiative |
+| Workflow Studio | Independent platform in development preview; not in production, not connected to CASMIQ. Several Studio screens still show simulated data. [Evidence](../../products/workflow-studio/06-READINESS-AND-VALIDATION.md) |
 | Report Studio and generative analytics | Planned / development initiative |
 | Intelligent matching and ML | Proposed unless demonstrated |
 
@@ -317,7 +333,7 @@ Enforce backend authorization, tenant boundaries, authentication, audit, validat
 1. Revalidate the CASMIQ staging foundation and prepare production release and pilots.
 2. Complete and validate the CASMIQ AI adviser on sample data.
 3. Separately, demonstrate JANE retrieval and controlled execution in preview, and evaluate any MJETHRO-AI integration.
-4. Prototype configurable workflow and reporting experiences.
+4. Complete the Workflow Studio screens and prototype configurable reporting experiences.
 5. Validate integrated scenarios and matching.
 6. Strengthen reusable interfaces, security, testing and documentation.
 7. Evaluate pilots and additional industry applications.

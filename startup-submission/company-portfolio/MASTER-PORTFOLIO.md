@@ -54,7 +54,7 @@ The two founders currently lead technology and sales and client engagement respe
 | CASMIQ AI adviser | Intended reading of inquiries, risk explanation, draft replies and human approval | In development; not shown as released |
 | MJETHRO-AI (MJETHRO Intelligence) | Independent AI software platform | **Development Preview**; not live in CASMIQ |
 | JANE | AI agent for people who work in the sales CRM; not customer-facing | **Preview Only** (preview branches); not commercially deployed |
-| Workflow Studio | Configurable process automation | **Planned** / development initiative |
+| Workflow Studio | Configurable process automation; separate platform | **Development Preview**; not in production and not connected to CASMIQ |
 | Report Studio | Configurable reporting and analytics | **Planned** / development initiative |
 
 ### Verified milestones and current stage

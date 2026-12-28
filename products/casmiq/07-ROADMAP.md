@@ -6,11 +6,11 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
-| **Revision date** | December 25, 2026 |
+| **Document version** | 1.2 (Workflow Studio's own status corrected to development preview; 1.1 recorded the owner decisions of December 25, 2026) |
+| **Revision date** | December 29, 2026 |
 | **Documentation status** | First complete edition, for review by the product owner |
 | **Implementation status** | Direction with classification. No dates or delivery commitments |
-| **Source revision** | Main `57b1a82`, self-service line `e2a2491`, candidate line `742c2df` ([explanation](README.md#source-revisions)) |
+| **Source revision** | Main `57b1a82`, self-service line `e2a2491`, candidate line `742c2df` ([explanation](README.md#source-revisions)). Workflow Studio status: platform main `0ad0f49`, see its [readiness record](../workflow-studio/06-READINESS-AND-VALIDATION.md) |
 | **Evidence** | Recorded product decisions and present source lines |
 | **Related documents** | [README](README.md) · [01](01-PURPOSE-AND-VISION.md) · [02](02-DESIGN-AND-SPECIFICATIONS.md) · [03](03-ARCHITECTURE-AND-TECHNOLOGY.md) · [04](04-PROCESS-AND-DESIGN-FLOWS.md) · [05](05-IMPLEMENTATION-PLAN.md) · [06](06-READINESS-AND-VALIDATION.md) · [Master context](MASTER-CONTEXT.md) |
 | **Open questions** | Last section of this document |
@@ -47,7 +47,7 @@ There are **no dates**, because none have been approved. "Short", "medium" and "
 - A functional property sales application with 41 documented capabilities, 30 of them implemented on the main line.
 - Two unmerged lines with self-service functions and the live assistant connection.
 - A staging environment with synthetic data. A production qualification installation is in preparation. No customer production.
-- Ecosystem technologies at different stages: MJETHRO-AI in development preview, JANE as an interface prototype in CASMIQ, Report Studio with an in-app foundation, Workflow Studio planned.
+- Ecosystem technologies at different stages: MJETHRO-AI in development preview, JANE as an interface prototype in CASMIQ, Report Studio with an in-app foundation, Workflow Studio as a separate platform in development preview, not connected to CASMIQ.
 
 ## 3. Roadmap overview
 
