@@ -6,7 +6,7 @@ This public master follows the structure of DICT Startup Portfolio Sections I–
 ## I. Startup background and history
 
 ### Company overview
-CrisHub Solutions Inc. is a technology company incorporated in the Philippines, based in Cavite. It develops practical software for high-friction local workflows. Its flagship product, **CASMIQ**, is a real estate sales CRM SaaS for Philippine real estate teams. CASMIQ is currently a functional prototype / MVP in staging at [staging.casmiq.uk](https://staging.casmiq.uk) and the company is pre-revenue.
+CrisHub Solutions Inc. is a technology company incorporated in the Philippines in December 2026, based in Cavite. It develops practical software for high-friction local workflows. Its flagship product, **CASMIQ**, is a real estate sales CRM SaaS for Philippine real estate teams. CASMIQ is currently a functional prototype / MVP in staging at [staging.casmiq.uk](https://staging.casmiq.uk) and the company is pre-revenue.
 
 Company registration details are recorded in CrisHub's official filings and in the private submission package; they are intentionally not reproduced in this public master.
 
@@ -53,9 +53,9 @@ The two founders currently lead technology and sales and client engagement respe
 | CASMIQ | Flagship real estate sales CRM SaaS: lead capture, pipeline visibility, follow-up accountability, site visits, approvals and reporting for agents, managers and admins | **Live on Staging Demo** ([staging.casmiq.uk](https://staging.casmiq.uk)); functional prototype / MVP; pre-revenue |
 | CASMIQ AI adviser | Intended reading of inquiries, risk explanation, draft replies and human approval | In development; not shown as released |
 | MJETHRO-AI (MJETHRO Intelligence) | Independent AI software platform | **Development Preview**; not live in CASMIQ |
-| JANE | AI agent for people who work in the sales CRM; not customer-facing | **Preview Only** (preview branches); not commercially deployed |
-| Workflow Studio | Configurable process automation | **Planned** / development initiative |
-| Report Studio | Configurable reporting and analytics | **Planned** / development initiative |
+| JANE | AI agent for people who work in the sales CRM; not customer-facing | Controlled preview; not commercially deployed |
+| Workflow Studio | Configurable process automation | Development preview; not connected to CASMIQ |
+| Report Studio | Configurable reporting and analytics | In-app module built in CASMIQ; separate product remains a later extraction |
 
 ### Verified milestones and current stage
 - CrisHub Solutions Inc. is incorporated in the Philippines (December 2026).

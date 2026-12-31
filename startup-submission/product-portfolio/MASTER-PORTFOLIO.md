@@ -31,12 +31,12 @@ CASMIQ is CrisHub Solutions Inc.'s flagship **real estate sales CRM SaaS** for P
 |---|---|
 | Product | CASMIQ, real estate sales CRM SaaS |
 | Stage | Functional prototype / MVP in staging |
-| Demonstration | [staging.casmiq.uk](https://staging.casmiq.uk), using sample data; planned production address app.casmiq.uk |
+| Demonstration | [staging.casmiq.uk](https://staging.casmiq.uk), using sample data. [app.casmiq.uk](https://app.casmiq.uk) is a reachable application host. Commercial production is not claimed |
 | Commercial status | Pre-revenue; no paying customers claimed |
 | AI adviser (reading, drafting, approval window) | In development; not shown as a released capability |
 | Next commercial step | Structured 60-day pilots with Philippine real estate sales teams (planned) |
 
-**Separate and future initiatives.** MJETHRO-AI is an independent AI software platform in development preview. JANE is a real estate AI assistant in preview branches only. Workflow Studio and Report Studio are planned / development initiatives. They are described later in this portfolio as architectural vision, not as deployed CASMIQ capabilities.
+**Separate and future initiatives.** MJETHRO-AI is an independent AI software platform in development preview. JANE is an assistant for people who work in the sales CRM, with a controlled preview; it is not commercially deployed. Workflow Studio is a development preview and is not connected to CASMIQ. In-app Report Studio is built inside CASMIQ; a separate Report Studio product remains a later extraction. They are not commercial production capabilities.
 
 ## 2. Executive overview and company introduction
 Business applications typically provide predefined interfaces, processes and reports. Users must navigate features, interpret information, coordinate activities and decide what to do next. CrisHub aims to progressively integrate intelligence into these activities through CASMIQ, its flagship intelligent business operations platform.
@@ -112,13 +112,13 @@ Labels follow the December 2026 working Startup Portfolio: *Live on the demo*, *
 | Free buyer safety page | CASMIQ | Planned |
 | Learning from pilot results | CASMIQ | Planned |
 | MJETHRO-AI (MJETHRO Intelligence) | Separate platform | Development Preview (separate platform); not live in CASMIQ |
-| JANE | Separate assistant | Preview Only (preview branches); not deployed in CASMIQ |
-| Workflow Studio | Planned initiative | Planned / development |
-| Report Studio | Planned initiative | Planned / development |
+| JANE | Separate assistant | Controlled preview; CASMIQ broker on `main`, off by default; not commercially deployed |
+| Workflow Studio | Development preview | Not connected to CASMIQ |
+| Report Studio | In-app module built; separate product later | In-app built; separate product planned |
 | Intelligent matching | Ownership open | Planned / Proposed |
 
 ### Prototype evidence and demo reference
-- **Working demonstration:** [staging.casmiq.uk](https://staging.casmiq.uk) (sample data). Planned production address: app.casmiq.uk.
+- **Working demonstration:** [staging.casmiq.uk/demo](https://staging.casmiq.uk/demo) (sample data). Public landing: [casmiq.uk](https://casmiq.uk). Application host: [app.casmiq.uk](https://app.casmiq.uk). Commercial production is not claimed.
 - **[Placeholder — sanitized screenshot: agent home and lead list showing attention reasons]**
 - **[Placeholder — sanitized screenshot: lead record with arrival, first response, last contact and next task]**
 - **[Placeholder — sanitized screenshot: manager team overview and reporting]**
@@ -145,9 +145,9 @@ A careful positioning statement from the December 2026 working Startup Portfolio
 CASMIQ owns industry-facing application experiences. The proposed reusable engines should expose documented integration contracts and avoid unnecessary coupling to real-estate-specific data. Domain adapters can supply entities, rules and context. Shared services should enforce identity, authorization, tenant isolation and audit.
 
 ## 7. MJETHRO-AI and JANE — separate and preview initiatives
-*Maturity: MJETHRO-AI is an independent platform in development preview. JANE exists in preview branches only. Neither is deployed in CASMIQ.*
+*Maturity: MJETHRO-AI is an independent platform in development preview. JANE has a controlled preview and an off-by-default CASMIQ broker. Neither is commercially deployed.*
 ### Product identity
-MJETHRO-AI (MJETHRO Intelligence) is an independent, reusable AI software platform, currently in development preview. JANE is the AI agent for people who work in the sales CRM. It is not customer-facing, exists in preview branches only and is not commercially deployed. The design intent is that JANE, or other future agents, could use MJETHRO-AI, and that a JANE experience could later be offered inside CASMIQ. These integrations are proposed and are not live. The underlying engine is intended to be transparent to users.
+MJETHRO-AI (MJETHRO Intelligence) is an independent, reusable AI software platform, currently in development preview. JANE is the AI agent for people who work in the sales CRM. It is not customer-facing and is not commercially deployed. A controlled preview exists at jane.casmiq.uk. The CASMIQ broker is on `main` and off by default. A live run of deployed CASMIQ against the real runtime was not verified in the 31 December 2026 edition. The underlying engine is intended to be transparent to users.
 
 ### Opportunity
 General-purpose chat interfaces may not know the user's business context or have authorized application tools. Natural-language interaction becomes operationally valuable when grounded in relevant information and connected to validated business actions.
@@ -193,7 +193,7 @@ Agent: “Jane, sino sa mga buyers ko ang kailangan kong balikan today?”
 In this illustration, JANE interprets the question, retrieves authorized customer records and pending commitments, presents prioritized follow-ups with reasons and offers to prepare messages for review. Fictional examples must be labeled; demonstrate actual behavior separately. This scenario is not a demonstration of a deployed CASMIQ feature.
 
 ### Validation and reuse
-Measure intent accuracy, authorized task success, permission enforcement, task time, response quality and cost. Compare against manual navigation. Future agents in customer service or operations could reuse the engine if integration boundaries are established. MJETHRO-AI remains in development preview and JANE in preview branches only.
+Measure intent accuracy, authorized task success, permission enforcement, task time, response quality and cost. Compare against manual navigation. Future agents in customer service or operations could reuse the engine if integration boundaries are established. MJETHRO-AI remains in development preview. JANE remains a controlled preview and is not commercially deployed.
 
 ## 8. Workflow Studio — Business software that adapts to the way you work
 *Maturity: planned / development initiative; not a deployed CASMIQ module.*
@@ -230,7 +230,7 @@ A new inquiry triggers a configured follow-up period. If contacted, complete the
 Potential benefits: fewer manual steps, more consistent processes, less developer dependency and clearer accountability. Measure execution reliability, configuration effort, manual steps removed and escalation accuracy. Future applications include service requests, onboarding and administrative approvals. Verify current development status.
 
 ## 9. Report Studio — From business questions to actionable insights
-*Maturity: planned / development initiative; not a deployed CASMIQ module.*
+*Maturity: in-app Report Studio is built inside CASMIQ. The separate Report Studio product remains a later extraction and is not a deployed production module.*
 ### Opportunity and approach
 Fixed reports can limit information exploration. Generative AI can simplify requests but must not invent business numbers. Report Studio aims to combine configurable reporting, authorized data access, validated calculations and AI-assisted interpretation.
 
@@ -290,7 +290,7 @@ Use actual screenshots of agent and manager workspaces, lead capture, follow-up,
 | MJETHRO-AI | Independent platform in development preview; not live in CASMIQ |
 | JANE | Preview branches only; not deployed in CASMIQ |
 | Self-service Workflow Studio | Planned / development initiative |
-| Report Studio and generative analytics | Planned / development initiative |
+| Report Studio and generative analytics | In-app module built; generative analytics and the separate product remain planned |
 | Intelligent matching and ML | Proposed unless demonstrated |
 
 ### Shared engineering

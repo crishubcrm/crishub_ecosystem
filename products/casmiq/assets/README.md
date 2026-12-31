@@ -6,8 +6,9 @@ All files in `screenshots/` show the actual application in sample mode. They wer
 
 | Files | Source line and revision | Note |
 |---|---|---|
-| `agent-*`, `lead-*`, `contact-360`, `deals-board`, `calendar`, `properties`, `reservations`, `logistics`, `requests`, `team-command-center`, `reporting`, `report-studio-templates`, `my-reports`, `automation-rule`, `modules`, `phone-*` | Self-service line `e2a2491` | Simulated server inside the browser |
-| `jane-*` | Candidate line `742c2df` | Scripted replies. No AI model |
+| `agent-*`, `lead-*`, `contact-360`, `deals-board`, `calendar`, `properties`, `reservations`, `logistics`, `requests`, `team-command-center`, `reporting`, `report-studio-templates`, `my-reports`, `automation-rule`, `modules`, `phone-*` | Captured 25 December 2026 from then self-service line `e2a2491`, now merged to `main` | Simulated server inside the browser |
+| `jane-*` | Captured 25 December 2026 from then candidate line `742c2df`, now merged to `main` | Scripted replies. No AI model |
+| `live-2026-12-31/*` | Live public pages, 31 December 2026 | Landing, staging demo, staging sign-in, app sign-in. No signed-in session |
 
 Captions are in [document 06](../06-READINESS-AND-VALIDATION.md#4-product-showcase).
 

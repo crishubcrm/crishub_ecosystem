@@ -9,11 +9,11 @@ This knowledge base supports startup innovation evaluation and public product co
 Present the existing application as the foundation for validating technology innovations, not merely a collection of CRM features. Explain the problem, engineering contribution, mechanism, demonstration, intended value and readiness for each innovation. Do not claim novelty simply because AI or automation is used. Compare specific capabilities against relevant alternatives using evidence.
 
 ## Product identities and maturity
-- **CASMIQ**: flagship real estate sales CRM SaaS and the application foundation for validation. Current stage: functional prototype / MVP in staging at [staging.casmiq.uk](https://staging.casmiq.uk) (planned production address: app.casmiq.uk); pre-revenue.
+- **CASMIQ**: flagship real estate sales CRM SaaS and the application foundation for validation. Current stage: working staging MVP with sample data at [staging.casmiq.uk](https://staging.casmiq.uk); [app.casmiq.uk](https://app.casmiq.uk) is a reachable application host; pre-revenue; no completed pilot.
 - **MJETHRO-AI (MJETHRO Intelligence)**: independent AI software platform in development preview. It is not live in CASMIQ. The intended design keeps the engine transparent to ordinary users.
-- **JANE**: AI agent for people who work in the sales CRM, in preview branches only. It is not customer-facing, and the agent for a possible customer-facing assistant is not decided. It is not deployed in CASMIQ and is not commercially deployed. A future JANE experience inside CASMIQ is proposed.
+- **JANE**: AI agent for people who work in the sales CRM. It is not customer-facing, and the agent for a possible customer-facing assistant is not decided. A controlled preview exists at [jane.casmiq.uk](https://jane.casmiq.uk). The CASMIQ broker is on `main` and off by default. JANE is not commercially deployed.
 - **Workflow Studio**: configurable process automation technology; planned / development initiative, not a deployed production module.
-- **Report Studio**: configurable reporting and intelligent analytics technology; planned / development initiative, not a deployed production module.
+- **Report Studio**: in-app Report Studio is built inside CASMIQ. A separate Report Studio product remains a later extraction and is not a deployed production module.
 - **Intelligent matching**: cross-cutting opportunity; final ownership is not established.
 
 Real estate is the first market, not the boundary of the technology. Independent commercialization of reusable engines is a future opportunity, subject to validation.

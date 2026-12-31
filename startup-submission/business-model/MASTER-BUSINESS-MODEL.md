@@ -88,6 +88,8 @@ Market value       = addressable users × annual subscription per user (from ₱
 
 The December 2026 working Startup Portfolio presented the following planning estimates. They are planning assumptions, not measured market data, and should be re-checked against their cited sources before any external submission.
 
+**Conflict recorded on 31 December 2026:** a later briefing for the DICT proposal cited TAM ₱81 million (13,500 users × ₱6,000 per year; half of 27,127 licensed broker examination passers, salespersons excluded), SAM about ₱16.2 million (20%, about 2,700 users) and SOM 120 users / ₱720,000. That set is not the same as the table below. This master keeps the earlier published figures until the founder confirms which set is current. See [evaluator pack traction](../evaluator-pack/TRACTION-AND-ROADMAP.md).
+
 | Level | Planning estimate | Basis stated in the working draft |
 |---|---|---|
 | TAM | About ₱465 million per year | About 77,500 active sellers at ₱6,000 per year, counting half of an estimated 155,000 sellers |
@@ -133,6 +135,6 @@ Focus on reliable daily operations, clear value realization, usable workflows an
 | Scope expansion | Prioritize the initial real estate market |
 
 ## Future ecosystem upside (outside current CASMIQ scope)
-MJETHRO-AI is an independent AI software platform in development preview. JANE is a real estate AI assistant in preview branches only. Workflow Studio and Report Studio are planned / development initiatives. If these mature and are validated, they could later support additional capabilities, add-ons or applications in other industries. None of them is part of CASMIQ's current revenue model, and none is a deployed CASMIQ production capability.
+MJETHRO-AI is an independent AI software platform in development preview. JANE is an assistant for people who work in the sales CRM, with a controlled preview; it is not commercially deployed. Workflow Studio is a development preview and is not connected to CASMIQ. In-app Report Studio is built inside CASMIQ; a separate Report Studio product remains a later extraction. None of these is part of CASMIQ's current revenue model, and none is a commercial production capability.
 
 Detailed financial projections, funding applications and internal commercial assumptions are maintained separately in the [non-public ecosystem](https://github.com/crishubcrm/crishub_ecosystem_private).

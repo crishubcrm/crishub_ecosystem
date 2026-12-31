@@ -6,11 +6,11 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
-| **Revision date** | December 25, 2026 |
-| **Documentation status** | First complete edition, for review by the product owner |
+| **Document version** | 1.2 (source and live-check update of 31 December 2026) |
+| **Revision date** | 31 December 2026 |
+| **Documentation status** | Updated edition, for review by the product owner |
 | **Implementation status** | Recommendation. The order, scope and staffing are not approved |
-| **Source revision** | Main `57b1a82`, self-service line `e2a2491`, candidate line `742c2df` ([explanation](README.md#source-revisions)) |
+| **Source revision** | `main` `ff5b3f40` (29 December 2026) ([explanation](README.md#source-revision)) |
 | **Evidence** | Present source lines, recorded decisions, release review and the gaps in document 06 |
 | **Related documents** | [README](README.md) · [01](01-PURPOSE-AND-VISION.md) · [02](02-DESIGN-AND-SPECIFICATIONS.md) · [03](03-ARCHITECTURE-AND-TECHNOLOGY.md) · [04](04-PROCESS-AND-DESIGN-FLOWS.md) · [06](06-READINESS-AND-VALIDATION.md) · [07](07-ROADMAP.md) · [Master context](MASTER-CONTEXT.md) |
 | **Open questions** | Last section of this document |
@@ -55,15 +55,14 @@
 
 | Component | State | Constraint for further work |
 |---|---|---|
-| 57 application modules with enforced boundaries | On the main line | Every new function needs a module and manifest |
-| About 700 described API operations | On the main line | Changes follow the compatibility policy |
-| Capability catalog with 708 entries, of which 674 exist and 665 have an API operation | On the main line | An entry is a description and not a permission |
+| 60 module manifests with enforced boundaries | On `main` `ff5b3f40` | Every new function needs a module and manifest |
+| 737 described API operations | On `main` `ff5b3f40` | Changes follow the compatibility policy |
+| Capability catalog with 715 entries | On `main` `ff5b3f40` | An entry is a description and not a permission |
 | Transactional events, rule runner, webhooks | On the main line | Consumers must accept repetition |
 | In-app Report Studio | On the main line | Datasets are single-subject |
-| JANE interface with scripted replies | On the main line, off | No durable conversation |
-| Self-service line: public access, sign-up, solo-owner policies, project attribution, page guides, renamed product | Separate line, large | Must be reconciled with main |
-| Candidate line: live assistant connection, delegated identity, usability corrections | Separate line, under review | Depends on decisions about data and activation |
-| Staging environment | Exists with synthetic data | The revision must be confirmed before a demonstration |
+| JANE interface and live broker | On `main`, off by default | No durable conversation. Live runtime proof still required |
+| Self-service: public access, sign-up path, solo model, project attribution, page guides, CASMIQ name | Merged to `main` | Landing says free trials open soon |
+| Staging environment | Exists with synthetic data | Live revision was not confirmed as `ff5b3f40` |
 
 ## 3. Work packages
 

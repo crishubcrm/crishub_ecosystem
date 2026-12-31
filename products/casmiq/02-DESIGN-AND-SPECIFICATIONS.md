@@ -6,11 +6,11 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
-| **Revision date** | December 25, 2026 |
-| **Documentation status** | First complete edition, for review by the product owner |
-| **Implementation status** | 30 of 41 capabilities implemented on the main line. None in customer production |
-| **Source revision** | Main `57b1a82`, self-service line `e2a2491`, candidate line `742c2df` ([explanation](README.md#source-revisions)) |
+| **Document version** | 1.2 (source and live-check update of 31 December 2026) |
+| **Revision date** | 31 December 2026 |
+| **Documentation status** | Updated edition, for review by the product owner |
+| **Implementation status** | 33 of 41 capabilities implemented on `main`. None in customer production |
+| **Source revision** | `main` `ff5b3f40` (29 December 2026) ([explanation](README.md#source-revision)) |
 | **Evidence** | Source code, API contract, capability catalog, module manifests and automated tests |
 | **Related documents** | [README](README.md) · [01](01-PURPOSE-AND-VISION.md) · [03](03-ARCHITECTURE-AND-TECHNOLOGY.md) · [04](04-PROCESS-AND-DESIGN-FLOWS.md) · [05](05-IMPLEMENTATION-PLAN.md) · [06](06-READINESS-AND-VALIDATION.md) · [07](07-ROADMAP.md) · [Master context](MASTER-CONTEXT.md) |
 | **Open questions** | Last section of this document |
@@ -42,7 +42,7 @@ Each major capability has a stable identifier such as `CAS-LEA-03`. The identifi
 | **Conceptual** | An idea with a proposed design and no commitment |
 | **Requires verification** | Code and tests exist, but correct operation depends on an outside party or environment that has not been tested |
 
-**Source lines.** The code is on three lines. A capability is attributed to the line in which it was found. See [source revisions](README.md#source-revisions).
+**Source line.** This edition reads one `main` revision. The 25 December edition used three lines; those lines are now merged. See [source revision](README.md#source-revision).
 
 Statements that begin with "Proposed:" describe a design that does not exist in code.
 
@@ -60,7 +60,7 @@ Statements that begin with "Proposed:" describe a design that does not exist in 
 | [CAS-LEA-03](#cas-lea-03) | Ownership, claims and handover | **Implemented** | Main line | Reusable |
 | [CAS-LEA-04](#cas-lea-04) | Lead routing | **Implemented** | Main line | Reusable |
 | [CAS-LEA-05](#cas-lea-05) | Meta Lead Ads connection and synchronization ledger | **Requires verification** | Main line | Reusable |
-| [CAS-LEA-06](#cas-lea-06) | Multi-source inquiries and project attribution | **In development** | Self-service line, not merged | Reusable |
+| [CAS-LEA-06](#cas-lea-06) | Multi-source inquiries and project attribution | **Implemented** | Main line | Reusable |
 | [CAS-ENG-01](#cas-eng-01) | Activities and timeline | **Implemented** | Main line | Reusable |
 | [CAS-ENG-02](#cas-eng-02) | Tasks, follow-up and escalation | **Implemented** | Main line | Reusable |
 | [CAS-ENG-03](#cas-eng-03) | Calendar and scheduling view | **Implemented** | Main line | Reusable |
@@ -79,9 +79,9 @@ Statements that begin with "Proposed:" describe a design that does not exist in 
 | [CAS-RPT-03](#cas-rpt-03) | My Reports and prompt-to-template | **Implemented** | Main line | Reusable |
 | [CAS-RPT-04](#cas-rpt-04) | Report Studio product and generative analytics | **Planned** | No code | Reusable |
 | [CAS-AIA-01](#cas-aia-01) | JANE conversation interface | **Prototype** | Main line | Reusable |
-| [CAS-AIA-02](#cas-aia-02) | JANE live connection and delegated identity | **In development** | Candidate line, not merged | Reusable |
+| [CAS-AIA-02](#cas-aia-02) | JANE live connection and delegated identity | **Requires verification** | Main line, off by default | Reusable |
 | [CAS-AIA-03](#cas-aia-03) | Relationship summary pilot | **Prototype** | Main line | Reusable |
-| [CAS-AIA-04](#cas-aia-04) | Conversational operations with confirmation | **In development** | Candidate line, not merged | Reusable |
+| [CAS-AIA-04](#cas-aia-04) | Conversational operations with confirmation | **Implemented** | Main line | Reusable |
 | [CAS-MAT-01](#cas-mat-01) | Interest and requirement foundation | **Implemented** | Main line | Real estate |
 | [CAS-MAT-02](#cas-mat-02) | Intelligent matching | **Conceptual** | No code | Mixed |
 | [CAS-DOC-01](#cas-doc-01) | Documents and templates | **Implemented** | Main line | Reusable |
@@ -90,9 +90,9 @@ Statements that begin with "Proposed:" describe a design that does not exist in 
 | [CAS-PLT-02](#cas-plt-02) | API, events, webhooks and capability catalog | **Implemented** | Main line | Reusable |
 | [CAS-PLT-03](#cas-plt-03) | Audit, privacy and retention | **Implemented** | Main line | Reusable |
 | [CAS-PLT-04](#cas-plt-04) | Provisioning, subscription and operations | **Implemented** | Main line | Reusable |
-| [CAS-PLT-05](#cas-plt-05) | Self-service access and public demonstration | **In development** | Self-service line, not merged | Reusable |
+| [CAS-PLT-05](#cas-plt-05) | Self-service access and public demonstration | **Implemented** | Main line | Reusable |
 
-**Totals:** 41 capabilities. 30 implemented, 4 in development, 2 requires verification, 2 planned, 2 prototype, 1 conceptual.
+**Totals:** 41 capabilities. 33 implemented, 3 requires verification, 2 planned, 2 prototype, 1 conceptual.
 
 ```mermaid
 flowchart TB
@@ -376,7 +376,7 @@ flowchart TB
 
 #### CAS-LEA-06: Multi-source inquiries and project attribution
 
-**Status:** In development (self-service line, not merged).
+**Status:** Implemented (main line). Live provider identifiers still depend on Meta verification under CAS-LEA-05.
 
 | Aspect | Specification |
 |---|---|
@@ -844,7 +844,7 @@ flowchart TB
 
 #### CAS-AIA-02: JANE live connection and delegated identity
 
-**Status:** In development (candidate line, not merged).
+**Status:** Requires verification (main line, off by default). Code and tests are on `main`. A live run of deployed CASMIQ against the real assistant runtime was not verified in this edition.
 
 | Aspect | Specification |
 |---|---|
@@ -892,7 +892,7 @@ flowchart TB
 
 #### CAS-AIA-04: Conversational operations with confirmation
 
-**Status:** In development (candidate line, not merged).
+**Status:** Implemented (main line). The first case is a prefilled task form that the person saves. Live AI use still depends on CAS-AIA-02.
 
 | Aspect | Specification |
 |---|---|
@@ -1114,7 +1114,7 @@ flowchart TB
 
 #### CAS-PLT-05: Self-service access and public demonstration
 
-**Status:** In development (self-service line, not merged).
+**Status:** Implemented (main line). Public demonstration is live with sample data. The landing page says free trials open soon.
 
 | Aspect | Specification |
 |---|---|

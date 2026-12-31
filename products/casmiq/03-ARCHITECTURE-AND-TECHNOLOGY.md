@@ -6,11 +6,11 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
-| **Revision date** | December 25, 2026 |
-| **Documentation status** | First complete edition, for review by the product owner |
+| **Document version** | 1.2 (source and live-check update of 31 December 2026) |
+| **Revision date** | 31 December 2026 |
+| **Documentation status** | Updated edition, for review by the product owner |
 | **Implementation status** | The application architecture is as-built. AI connection in development. Workflow, analytics product and matching are proposed |
-| **Source revision** | Main `57b1a82`, self-service line `e2a2491`, candidate line `742c2df` ([explanation](README.md#source-revisions)) |
+| **Source revision** | `main` `ff5b3f40` (29 December 2026) ([explanation](README.md#source-revision)) |
 | **Evidence** | Source structure, architecture tests, contracts and accepted architecture decisions |
 | **Related documents** | [README](README.md) · [01](01-PURPOSE-AND-VISION.md) · [02](02-DESIGN-AND-SPECIFICATIONS.md) · [04](04-PROCESS-AND-DESIGN-FLOWS.md) · [05](05-IMPLEMENTATION-PLAN.md) · [06](06-READINESS-AND-VALIDATION.md) · [07](07-ROADMAP.md) · [Master context](MASTER-CONTEXT.md) |
 | **Open questions** | Last section of this document |
@@ -63,8 +63,8 @@ flowchart TB
 |---|---|
 | Web application, API, domain modules, outbox, background processing, signed intake | **Existing** |
 | Provider integrations | **Existing**, tested with simulated providers |
-| JANE broker with delegated identity | **In development**, unmerged |
-| MJETHRO-AI connection | **In development** on both sides, contract version 1 written, each side tested only against a simulation of the other |
+| JANE broker with delegated identity | **On `main`**, off by default. Live run against the real runtime requires verification |
+| MJETHRO-AI connection | Contract version 1 written. Separate JANE preview exists. CASMIQ-to-runtime live proof requires verification |
 | Workflow Studio, Report Studio as separate products | **Planned** |
 
 ### 1.1 Architecture in five sentences
@@ -97,7 +97,7 @@ Arrows mean "may depend on". The opposite direction is forbidden and tested. Con
 - a module declares what it requires, and an undeclared use fails a test;
 - the bundled plugin uses published contracts only.
 
-The main source line contains **57 application modules** and one bundled plugin.
+The main source line contains **60 module manifests**, including the bundled Reports Assistant plugin. The 25 December edition counted 57 application modules and one bundled plugin.
 
 | Layer | Modules (summary) |
 |---|---|

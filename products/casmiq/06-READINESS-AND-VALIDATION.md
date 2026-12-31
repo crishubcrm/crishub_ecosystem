@@ -6,12 +6,12 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
-| **Revision date** | December 25, 2026 |
-| **Documentation status** | First complete edition, for review by the product owner |
+| **Document version** | 1.2 (source and live-check update of 31 December 2026) |
+| **Revision date** | 31 December 2026 |
+| **Documentation status** | Updated edition, for review by the product owner |
 | **Implementation status** | Evaluation and controlled pilot preparation. No production customer |
-| **Source revision** | Main `57b1a82`, self-service line `e2a2491`, candidate line `742c2df` ([explanation](README.md#source-revisions)) |
-| **Evidence** | Test runs and screenshots of December 25, 2026, and earlier test records of the project |
+| **Source revision** | `main` `ff5b3f40` (29 December 2026) ([explanation](README.md#source-revision)) |
+| **Evidence** | Source read of `ff5b3f40`, live URL checks of 31 December 2026, screenshots of 25 December 2026, and the test tables below |
 | **Related documents** | [README](README.md) · [01](01-PURPOSE-AND-VISION.md) · [02](02-DESIGN-AND-SPECIFICATIONS.md) · [03](03-ARCHITECTURE-AND-TECHNOLOGY.md) · [04](04-PROCESS-AND-DESIGN-FLOWS.md) · [05](05-IMPLEMENTATION-PLAN.md) · [07](07-ROADMAP.md) · [Master context](MASTER-CONTEXT.md) |
 | **Open questions** | Last section of this document |
 
@@ -35,8 +35,8 @@
 | Does the application work? | Yes, as a functional prototype and MVP. The core operations are implemented and covered by automated tests |
 | Is it in production? | **No.** There is a staging environment with synthetic data. No customer organization uses CASMIQ |
 | Is there revenue or a measured customer result? | **No.** The product is pre-revenue and no pilot has been run |
-| Is there AI in it? | An interface prototype with scripted replies, and a live connection in development. **No AI model answers users in a deployed CASMIQ** |
-| Is it one release? | Not yet. Capabilities are spread across three source lines |
+| Is there AI in it? | The JANE broker is on `main` and off by default. A separate controlled preview exists at jane.casmiq.uk. **This edition does not claim that a model answers ordinary CASMIQ demonstration users** |
+| Is it one release? | Source is one `main` line. There is still no tagged release |
 | What prevents a launch with real customers? | Consolidation into one tested release, proof on the target host including restore, live provider verification, legal and privacy review, commercial terms |
 
 **Overall classification: evaluation and controlled pilot preparation.** This is the classification of the project's own release review of the self-service line, which found that line not ready to merge at that time.
@@ -48,13 +48,13 @@
 | **Repository** | One private source repository with server, browser application, contracts, tests and decision records |
 | **Runtime** | One server application, a relational database and scheduled background work |
 | **Installation model** | One installation for each customer organization |
-| **Modules** | 57 application modules and one bundled plugin |
-| **Contracts** | 702 described API operations, versioned event schemas and a capability catalog with 708 entries |
-| **Tests present** | 588 server test files, 399 browser-application test files and 54 browser journey files on the main line |
+| **Modules** | 60 module manifests on `main` `ff5b3f40` |
+| **Contracts** | 737 described API operations, 86 event schemas and a capability catalog with 715 entries |
+| **Tests present** | 627 server test files, 426 browser-application test files and 57 browser journey files |
 | **Prototypes** | JANE interface, relationship summary |
 | **Demonstration data** | Generators for fictional companies with teams, leads, viewings and history |
 
-The catalog contains more entries than existing functions because it also names gaps: 674 of the 708 entries exist in the application, and 665 have an API operation.
+The catalog contains more entries than existing functions because it also names gaps. Counts above were taken from the files on `ff5b3f40`.
 
 ## 3. Capability readiness matrix
 
@@ -72,7 +72,7 @@ Status words are defined in [document 02, section 1](02-DESIGN-AND-SPECIFICATION
 | [CAS-LEA-03](02-DESIGN-AND-SPECIFICATIONS.md#cas-lea-03) Ownership, claims and handover | **Implemented** | Code, tests with parallel processes, screenshot | None known in the core function | Foundation modules | Use by a real team |
 | [CAS-LEA-04](02-DESIGN-AND-SPECIFICATIONS.md#cas-lea-04) Lead routing | **Implemented** | Code, automated tests, dry run | No learned distribution | Foundation modules | Rules of a real organization |
 | [CAS-LEA-05](02-DESIGN-AND-SPECIFICATIONS.md#cas-lea-05) Meta Lead Ads connection and synchronization ledger | **Requires verification** | Code, tests with a simulated provider | Provider review not submitted, no live delivery recorded | Provider | Live test Page, comparison of ledger and provider |
-| [CAS-LEA-06](02-DESIGN-AND-SPECIFICATIONS.md#cas-lea-06) Multi-source inquiries and project attribution | **In development** | Code and tests on the self-service line | Not merged. No campaign names | WP-01 | Merge, live identifiers from the provider |
+| [CAS-LEA-06](02-DESIGN-AND-SPECIFICATIONS.md#cas-lea-06) Multi-source inquiries and project attribution | **Implemented** | Code on `main`, including project-question mapping | Live provider identifiers still depend on Meta verification | CAS-LEA-05 | Live identifiers from the provider |
 | [CAS-ENG-01](02-DESIGN-AND-SPECIFICATIONS.md#cas-eng-01) Activities and timeline | **Implemented** | Code, automated tests, screenshot | No telephony integration | Foundation modules | Quality of logging in a pilot |
 | [CAS-ENG-02](02-DESIGN-AND-SPECIFICATIONS.md#cas-eng-02) Tasks, follow-up and escalation | **Implemented** | Code, automated tests | No screen to reschedule or reassign | Foundation modules | Cadence decision |
 | [CAS-ENG-03](02-DESIGN-AND-SPECIFICATIONS.md#cas-eng-03) Calendar and scheduling view | **Implemented** | Code, automated tests, screenshot | External copy in test mode | Google account for the copy | Real calendar account |
@@ -91,9 +91,9 @@ Status words are defined in [document 02, section 1](02-DESIGN-AND-SPECIFICATION
 | [CAS-RPT-03](02-DESIGN-AND-SPECIFICATIONS.md#cas-rpt-03) My Reports and prompt-to-template | **Implemented** | Code, automated tests, screenshot | Keyword matching, not AI | Foundation modules | Usefulness for agents |
 | [CAS-RPT-04](02-DESIGN-AND-SPECIFICATIONS.md#cas-rpt-04) Report Studio product and generative analytics | **Planned** | None | Depends on dataset contract and AI position | Report Studio, MJETHRO-AI | Evaluation set |
 | [CAS-AIA-01](02-DESIGN-AND-SPECIFICATIONS.md#cas-aia-01) JANE conversation interface | **Prototype** | Code, unit and browser tests, screenshots | Scripted replies, off by default, no stored conversation | Foundation modules | Usability test |
-| [CAS-AIA-02](02-DESIGN-AND-SPECIFICATIONS.md#cas-aia-02) JANE live connection and delegated identity | **In development** | Code and tests on the candidate line, simulated runtime | Not merged. Never run with the real engine | MJETHRO-AI, data decision | End-to-end run, adversarial tests |
+| [CAS-AIA-02](02-DESIGN-AND-SPECIFICATIONS.md#cas-aia-02) JANE live connection and delegated identity | **Requires verification** | Code and tests on `main`, off by default | Live run of deployed CASMIQ against the real runtime not verified in this edition | MJETHRO-AI, data decision | End-to-end run, adversarial tests |
 | [CAS-AIA-03](02-DESIGN-AND-SPECIFICATIONS.md#cas-aia-03) Relationship summary pilot | **Prototype** | Code, automated tests | Demonstration only, off by default | Foundation modules | Quality evaluation |
-| [CAS-AIA-04](02-DESIGN-AND-SPECIFICATIONS.md#cas-aia-04) Conversational operations with confirmation | **In development** | Prefilled task form on the candidate line, scripted proposal on main | One action | CAS-AIA-02 | Further forms, idempotency |
+| [CAS-AIA-04](02-DESIGN-AND-SPECIFICATIONS.md#cas-aia-04) Conversational operations with confirmation | **Implemented** | Prefilled task form on `main` | One action. Live AI use depends on CAS-AIA-02 | CAS-AIA-02 | Further forms, idempotency |
 | [CAS-MAT-01](02-DESIGN-AND-SPECIFICATIONS.md#cas-mat-01) Interest and requirement foundation | **Implemented** | Code, automated tests | No structured requirement profile | Foundation modules | Data completeness |
 | [CAS-MAT-02](02-DESIGN-AND-SPECIFICATIONS.md#cas-mat-02) Intelligent matching | **Conceptual** | None. A search of the source found no scoring, recommendation or learning code | Everything is open | CAS-MAT-01, ownership decision | Research and labelled examples |
 | [CAS-DOC-01](02-DESIGN-AND-SPECIFICATIONS.md#cas-doc-01) Documents and templates | **Implemented** | Code, automated tests | No electronic signature | Storage provider (optional) | Storage provider account, legal text review |
@@ -102,13 +102,12 @@ Status words are defined in [document 02, section 1](02-DESIGN-AND-SPECIFICATION
 | [CAS-PLT-02](02-DESIGN-AND-SPECIFICATIONS.md#cas-plt-02) API, events, webhooks and capability catalog | **Implemented** | Code, contract tests, catalog | No idempotency key on several create operations | Foundation modules | External integrator |
 | [CAS-PLT-03](02-DESIGN-AND-SPECIFICATIONS.md#cas-plt-03) Audit, privacy and retention | **Implemented** | Code, automated tests | Retention off until chosen | Foundation modules | Legal review |
 | [CAS-PLT-04](02-DESIGN-AND-SPECIFICATIONS.md#cas-plt-04) Provisioning, subscription and operations | **Implemented** | Scripts, tests, staging releases, rehearsals | No production customer, no restore on the host, manual billing | Host | Host drill |
-| [CAS-PLT-05](02-DESIGN-AND-SPECIFICATIONS.md#cas-plt-05) Self-service access and public demonstration | **In development** | Code and tests on the self-service line, staging demonstration recorded | Not merged. Manual provisioning | Host, plans | Hosted walk-through |
+| [CAS-PLT-05](02-DESIGN-AND-SPECIFICATIONS.md#cas-plt-05) Self-service access and public demonstration | **Implemented** | Code on `main`. Live demo checked on 31 December 2026 | Landing says free trials open soon. Manual provisioning remains | Host, plans | Hosted walk-through of sign-up |
 
 ```mermaid
 pie showData title Capabilities by status
-    "Implemented" : 30
-    "In development" : 4
-    "Requires verification" : 2
+    "Implemented" : 33
+    "Requires verification" : 3
     "Prototype" : 2
     "Planned" : 2
     "Conceptual" : 1
@@ -120,8 +119,9 @@ The number of capabilities is not a measure of completeness, because capabilitie
 
 All images are **actual screens** of the application, captured on December 25, 2026 from a local build in sample mode. People, companies, telephone numbers, prices and results are **fictional**. No image shows a customer, and no figure in an image is a business result.
 
-- Images without JANE: self-service line, revision `e2a2491`.
-- Images with JANE: candidate line, revision `742c2df`, scripted replies.
+- Images without JANE: captured on 25 December 2026 from the then self-service line `e2a2491`, now merged to `main`.
+- Images with JANE: captured on 25 December 2026 from the then candidate line `742c2df`, scripted replies, now merged to `main`.
+- Live captures of 31 December 2026: [assets/screenshots/live-2026-12-31](assets/screenshots/live-2026-12-31/).
 
 ### 4.1 The agent's day
 
@@ -319,7 +319,9 @@ Inquiry, briefing by JANE with a real model, matching, viewing, process and gene
 
 ### 6.1 Tests executed for this documentation
 
-These runs were made on December 25, 2026 in an isolated cloud environment, without access to any installation.
+A new server run on in-memory SQLite was started on 31 December 2026 against `main` `ff5b3f40`. The result is recorded in section 6.1a when the run finishes. SQLite is not MySQL verification. No live provider and no paid API key were used.
+
+The earlier runs below were made on December 25, 2026 in an isolated cloud environment, without access to any installation. They remain historical evidence for that edition.
 
 | Suite | Revision | Result |
 |---|---|---|
@@ -332,6 +334,14 @@ These runs were made on December 25, 2026 in an isolated cloud environment, with
 The two main revisions differ only in the demonstration-data generator.
 
 **Reading these results correctly.** In-memory SQLite is a quick check. It does not replace a run on the server database engines. The journeys use a simulated server. No provider, no AI model and no production host took part.
+
+### 6.1a Server run of 31 December 2026
+
+| Suite | Revision | Result |
+|---|---|---|
+| Server tests on in-memory SQLite | `main` `ff5b3f40` | 4,527 tests: 4,449 passed, 77 skipped, **1 failed**. The failure is `SetupAccessTest` expecting the MySQL driver check to pass. This documentation environment had SQLite PDO and did not have the MySQL PDO extension. The run is not MySQL verification |
+
+
 
 ### 6.2 Tests recorded by the project and not repeated here
 
@@ -403,7 +413,10 @@ No target below has been approved, and **no value has been measured with custome
 | Screenshots | [assets/screenshots](assets/README.md) | Public |
 | Test runs of December 25, 2026 | Section 6.1 | Public summary |
 | Source, decision records, test records | Private CASMIQ source repository | Authorized people |
-| Staging demonstration | [staging.casmiq.uk](https://staging.casmiq.uk) | Its availability and revision were not checked for this document |
+| Staging demonstration | [staging.casmiq.uk](https://staging.casmiq.uk) | Reachable on 31 December 2026. Demo and sign-in pages rendered. Live commit not confirmed |
+| Public landing | [casmiq.uk](https://casmiq.uk) | Reachable on 31 December 2026. Sample-data labels present |
+| Application host | [app.casmiq.uk](https://app.casmiq.uk) | Sign-in page reachable on 31 December 2026. Health endpoint reported degraded |
+| JANE preview | [jane.casmiq.uk](https://jane.casmiq.uk) | Controlled preview. Credentials not published |
 | Releases | [releases](releases/README.md) | None published |
 
 ## 9. Discrepancies found
@@ -413,7 +426,9 @@ No target below has been approved, and **no value has been measured with custome
 | D1 | Earlier documents in this directory called the architecture "proposed, not as-built". The application is largely built | Replaced by as-built descriptions with status |
 | D2 | Ecosystem pages call Report Studio "planned", while an in-app implementation exists | Both are true for different things. The in-app function is CAS-RPT-02, the product is planned |
 | D3 | The repository instructions and the startup submission called JANE "customer-facing", while the product brief and the MJETHRO-AI documents describe an agent for users inside CASMIQ | Resolved on December 25, 2026. JANE is the agent for the sales CRM and is not customer-facing. The wording was corrected |
-| D4 | Ecosystem pages place JANE in "preview branches only". Its interface with scripted replies is now on the main line and off by default | Stated in CAS-AIA-01. The live connection is still on a branch |
+| D4 | Ecosystem pages placed JANE in "preview branches only". The live connection is now on `main`, off by default, and a controlled preview site exists | Corrected in this edition. Commercial deployment is still not claimed |
+| D9 | 25 December CASMIQ documents described three unmerged lines | Those commits are ancestors of `ff5b3f40`. This edition reads one `main` line |
+| D10 | Product notes call `app.casmiq.uk` production. Ecosystem notes called it a planned production address | Both hosts answer. This edition does not claim commercial production or customers |
 | D5 | CASMIQ is described as a "real estate sales CRM" in several places and as intelligent business operations in the new positioning | This set uses the new positioning and states the present market |
 | D6 | The CASMIQ name is complete only on the self-service line. An earlier working name remains in parts of the main line | Part of WP-01 |
 | D7 | Some project status pages are older than the code | Code and tests were given priority |

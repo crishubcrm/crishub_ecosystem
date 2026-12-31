@@ -13,6 +13,7 @@ Workflow Studio is CrisHub's technology for designing, publishing and running bu
 | Revision date | 2026-12-25 |
 | Document status | Current |
 | Source revision | Platform `main` `0ad0f49`; CASMIQ `main` `57b1a82`; MJETHRO-AI `main` `dbbb206` |
+| Later CASMIQ note | On 31 December 2026 CASMIQ `main` was `ff5b3f40`. Workflow Studio is still not connected to CASMIQ. This Workflow Studio set was not re-verified against the later CASMIQ revision |
 
 ![Workflow Studio visual designer with sample data](assets/screenshots/studio-visual-designer.png)
 

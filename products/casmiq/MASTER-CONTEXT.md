@@ -6,11 +6,11 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
-| **Revision date** | December 25, 2026 |
-| **Documentation status** | First complete edition, for review by the product owner |
-| **Implementation status** | Functional prototype and MVP, pre-revenue, staging with synthetic data |
-| **Source revision** | Main `57b1a82`, self-service line `e2a2491`, candidate line `742c2df` ([explanation](README.md#source-revisions)) |
+| **Document version** | 1.2 (source and live-check update of 31 December 2026) |
+| **Revision date** | 31 December 2026 |
+| **Documentation status** | Updated edition, for review by the product owner |
+| **Implementation status** | Working staging MVP, pre-revenue, sample data. No completed pilot |
+| **Source revision** | `main` `ff5b3f40` (29 December 2026) ([explanation](README.md#source-revision)) |
 | **Evidence** | The seven primary documents |
 | **Related documents** | [README](README.md) · [01](01-PURPOSE-AND-VISION.md) · [02](02-DESIGN-AND-SPECIFICATIONS.md) · [03](03-ARCHITECTURE-AND-TECHNOLOGY.md) · [04](04-PROCESS-AND-DESIGN-FLOWS.md) · [05](05-IMPLEMENTATION-PLAN.md) · [06](06-READINESS-AND-VALIDATION.md) · [07](07-ROADMAP.md) |
 | **Open questions** | Section 19 |
@@ -71,16 +71,16 @@ Agents (including independent agents), team leaders, sales managers, brokers and
 |---|---|---|
 | Foundation | CAS-IDN-01, CAS-ORG-01, CAS-ACC-01, CAS-WSP-01 | Implemented |
 | Customers | CAS-CNT-01 | Implemented |
-| Leads | CAS-LEA-01 to 06 | Implemented. Live provider proof missing (05). Project attribution unmerged (06) |
+| Leads | CAS-LEA-01 to 06 | Implemented. Live provider proof missing (05). Project attribution is on `main` (06) |
 | Engagement | CAS-ENG-01 to 04 | Implemented. Messaging needs live verification (04) |
 | Sales | CAS-DEA-01, 02 | Implemented |
 | Real estate | CAS-REA-01 to 04 | Implemented |
 | Workflow | CAS-REQ-01, CAS-WFL-01, 02 | Requests and rules implemented. Workflow Studio planned (WFL-02) |
 | Reporting | CAS-RPT-01 to 04 | Implemented in the application. Product and AI analytics planned (04) |
-| AI assistance | CAS-AIA-01 to 04 | Interface prototype (01), live connection in development (02), summary prototype (03), confirmed changes in development (04) |
+| AI assistance | CAS-AIA-01 to 04 | Interface prototype (01), live connection on `main` and requiring verification (02), summary prototype (03), confirmed task form on `main` (04) |
 | Matching | CAS-MAT-01, 02 | Interests implemented (01). Matching conceptual (02) |
 | Documents and data | CAS-DOC-01, CAS-DAT-01 | Implemented |
-| Platform | CAS-PLT-01 to 05 | Implemented. Self-service access unmerged (05) |
+| Platform | CAS-PLT-01 to 05 | Implemented. Self-service access is on `main` (05) |
 
 Specifications: [02](02-DESIGN-AND-SPECIFICATIONS.md#3-capability-specifications).
 
@@ -116,7 +116,7 @@ PHP 8.2 or later with Laravel 12. TypeScript with React 18, React Router and Vit
 | Technology | Identity | State with CASMIQ |
 |---|---|---|
 | **MJETHRO-AI** | Reusable AI engine behind the scenes | Integration in development, contract version 1, simulated on both sides. See its [master context](../mjethro-ai/MASTER-CONTEXT.md) |
-| **JANE** | The communicating agent that people talk to in CASMIQ | Prototype with scripted replies |
+| **JANE** | The communicating agent that people talk to in CASMIQ | Live broker on `main`, off by default. Scripted prototype remains. Separate controlled preview at jane.casmiq.uk |
 | **Workflow Studio** | Configurable processes | Planned. Not the same as built-in rules |
 | **Report Studio** | Configurable analytics | In-app foundation, product planned |
 | **Intelligent matching** | Query filters from the need, AI analysis of the results, presentable recommendation | Conceptual, ownership open |
@@ -133,7 +133,7 @@ Fourteen architecture decisions with context, alternatives and trade-offs: [03, 
 
 ## 15. Current implementation status
 
-Functional prototype and MVP. Pre-revenue. Staging with synthetic data. No production customer. Three source lines, see [source revisions](README.md#source-revisions). 41 capabilities: 30 implemented, 4 in development, 2 requiring verification, 2 prototypes, 2 planned, 1 conceptual. Evidence: [06](06-READINESS-AND-VALIDATION.md).
+Working staging MVP. Pre-revenue. Sample data. No completed pilot. One current `main` line, see [source revision](README.md#source-revision). 41 capabilities: 33 implemented, 3 requiring verification, 2 prototypes, 2 planned, 1 conceptual. Evidence: [06](06-READINESS-AND-VALIDATION.md).
 
 ## 16. Development priorities
 
