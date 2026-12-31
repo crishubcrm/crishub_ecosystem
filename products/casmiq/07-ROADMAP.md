@@ -6,11 +6,11 @@
 |---|---|
 | **Product** | CASMIQ |
 | **Category** | Business operations application, real estate first |
-| **Document version** | 1.1 (owner decisions of December 25, 2026 on JANE's audience and intelligent matching) |
-| **Revision date** | December 25, 2026 |
-| **Documentation status** | First complete edition, for review by the product owner |
+| **Document version** | 1.2 (source and live-check update of 31 December 2026) |
+| **Revision date** | 31 December 2026 |
+| **Documentation status** | Updated edition, for review by the product owner |
 | **Implementation status** | Direction with classification. No dates or delivery commitments |
-| **Source revision** | Main `57b1a82`, self-service line `e2a2491`, candidate line `742c2df` ([explanation](README.md#source-revisions)) |
+| **Source revision** | `main` `ff5b3f40` (29 December 2026) ([explanation](README.md#source-revision)) |
 | **Evidence** | Recorded product decisions and present source lines |
 | **Related documents** | [README](README.md) · [01](01-PURPOSE-AND-VISION.md) · [02](02-DESIGN-AND-SPECIFICATIONS.md) · [03](03-ARCHITECTURE-AND-TECHNOLOGY.md) · [04](04-PROCESS-AND-DESIGN-FLOWS.md) · [05](05-IMPLEMENTATION-PLAN.md) · [06](06-READINESS-AND-VALIDATION.md) · [Master context](MASTER-CONTEXT.md) |
 | **Open questions** | Last section of this document |
@@ -44,10 +44,10 @@ There are **no dates**, because none have been approved. "Short", "medium" and "
 
 ## 2. Current position
 
-- A functional property sales application with 41 documented capabilities, 30 of them implemented on the main line.
-- Two unmerged lines with self-service functions and the live assistant connection.
-- A staging environment with synthetic data. A production qualification installation is in preparation. No customer production.
-- Ecosystem technologies at different stages: MJETHRO-AI in development preview, JANE as an interface prototype in CASMIQ, Report Studio with an in-app foundation, Workflow Studio planned.
+- A functional property sales application with 41 documented capabilities, 33 of them implemented on `main`.
+- Self-service and the live assistant connection are merged to `main`. The assistant remains off by default.
+- A staging environment with synthetic data. `app.casmiq.uk` answers as an application host. No customer production and no completed pilot.
+- Ecosystem technologies at different stages: MJETHRO-AI in development preview, JANE with a controlled preview and an off-by-default CASMIQ broker, in-app Report Studio built, Workflow Studio not connected.
 
 ## 3. Roadmap overview
 
